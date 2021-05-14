@@ -4,7 +4,7 @@ PNU, as in "PNU is Not Unix", is yet another collection of [UNIX](https://en.wik
 It's meant to be pronounced "Pneu" (tyre in French), a "pun" which seems appropriate as it's clearly another reinvention of the [wheel](http://www.catb.org/jargon/html/W/wheel.html), longtime after the [GNU project](https://www.gnu.org/gnu/thegnuproject.en.html) :-)!
 
 ## Documentation
-1. [The Player's Handbook](https://github.com/HubTou/PNU/wiki/The-Player's-Handbook)
-2. [The Monster Manual](https://github.com/HubTou/PNU/wiki/The-Monster-Manual)
-2. [Forgotten Realms](https://github.com/HubTou/PNU/wiki/Forgotten-Realms)
+1. [The Player's Handbook](https://github.com/HubTou/PNU/wiki/The-Player's-Handbook) (TODO)
+2. [The Monster Manual](https://github.com/HubTou/PNU/wiki/The-Monster-Manual) (TODO)
+2. [Forgotten Realms](https://github.com/HubTou/PNU/wiki/Forgotten-Realms) (TODO)
 3. [Wilderness Survival Guide](https://github.com/HubTou/PNU/wiki/Wilderness-Survival-Guide)
