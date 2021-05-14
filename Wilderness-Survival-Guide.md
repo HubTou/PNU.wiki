@@ -1,5 +1,7 @@
 # [Wilderness Survival Guide](https://en.wikipedia.org/wiki/Wilderness_Survival_Guide)
-If you want to experience Unix on Windows without waiting for the project progress (not even speaking of completion :-) ) there are several solutions available. Here's a list of some of them:
+If you want to experience Unix on Windows without waiting for the project progress (not even speaking of completion :-) ) there are several solutions available.
+
+Here's a list of some of them:
 
 ### From Microsoft itself:
 
