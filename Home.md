@@ -3,5 +3,5 @@ PNU, as in "PNU is Not Unix", is yet another collection of [UNIX](https://en.wik
 
 It's meant to be pronounced "Pneu" (tyre in French), a "pun" which seems appropriate as it's clearly another reinvention of the [wheel](http://www.catb.org/jargon/html/W/wheel.html), longtime after the [GNU project](https://www.gnu.org/gnu/thegnuproject.en.html) :-)!
 
-1. [The Player's Handbook](players_handbook)
-2. [The Monster Manual](monster_manual)
+1. [The Player's Handbook](https://github.com/HubTou/PNU/wiki/The-Player's-Handbook)
+2. [The Monster Manual](https://github.com/HubTou/PNU/wiki/The-Monster-Manual)
