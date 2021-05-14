@@ -26,6 +26,6 @@ Years | Name | Windows Version | Comments
 1989-2017 | [MKS Toolkit](https://en.wikipedia.org/wiki/MKS_Toolkit) | All |
 1996-2010 | [Interix](https://en.wikipedia.org/wiki/Interix) | NT, 2003 R2-2012, Vista, 7, 8| Deprecated
 
-Feel free to comment if you think I've forgotten other significant ones!
+Let's [discuss about it](https://github.com/HubTou/PNU/discussions) if you think I've forgotten other significant ones!
 
 Of course you can also select any real Unix-like system and run it under Windows on [VirtualBox](https://www.virtualbox.org/).
