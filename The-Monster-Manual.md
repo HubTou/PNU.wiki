@@ -32,6 +32,7 @@ false|return false value|[posix](https://pubs.opengroup.org/onlinepubs/969991979
 file|determine file type|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/file.html)||[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/file)|0||||
 find|walk a file hierarchy|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/find.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=find&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/find)|1839|C, Bash|||
 fold|fold long lines for finite width output device|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/fold.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=fold&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/fold)|164|C, Bash|||
+gencat|NLS catalog compiler|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/gencat.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=gencat&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/gencat)|431|C|||
 getopts|shell builtin|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/getopts.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=getopts&manpath=FreeBSD+13.0-current)||||||
 grep|file pattern searcher|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/grep.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=grep&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/grep)|1464|C, Bash|[jargon](http://www.catb.org/jargon/html/G/grep.html)||
 head|display first lines of a file|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/head.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=head&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/head)|208|C, Bash|||
@@ -87,12 +88,12 @@ zcat|compression/decompression tool using Lempel-Ziv coding (LZ77)|[posix](https
 ### Other POSIX commands
 Command|Whatis|POSIX|man|src|SLOC|Languages|Jargon|Comments
 ---|---|---|---|---|---|---|---|---
-admin||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/admin.html)|||||[jargon](http://www.catb.org/jargon/html/A/admin.html)||
+admin||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/admin.html)|||||[jargon](http://www.catb.org/jargon/html/A/admin.html)|SCCS|
 alias|shell builtin|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/alias.html)||[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/alias)|1|Bash|||
 ar|create, modify, and extract from archives|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/ar.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=ar&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/ar)|1082|C|||
 asa|interpret carriage-control characters|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/asa.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=asa&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/asa)|77|C|||
-at|queue, examine or delete jobs for later execution|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/at.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=at&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/at)|1065|C|||
-batch|queue, examine or delete jobs for later execution|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/batch.html)|||||[jargon](http://www.catb.org/jargon/html/B/batch.html)||
+at|queue, examine or delete jobs for later execution|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/at.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=at&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/at)|1065|C||Cron|
+batch|queue, examine or delete jobs for later execution|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/batch.html)|||||[jargon](http://www.catb.org/jargon/html/B/batch.html)|Cron|
 bg|shell builtin|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/bg.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=bg&manpath=FreeBSD+13.0-current)||||||
 c99|standard C language compiler|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/c99.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=c99&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/c99)|66|C|||
 cd|shell builtin|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/cd.html)|||||||
@@ -101,18 +102,17 @@ chgrp|change group|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/util
 chmod|change file modes|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/chmod.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=chmod&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/chmod)|261|C, Bash|||
 chown|change file owner and group|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/chown.html)|[man(8)](https://www.freebsd.org/cgi/man.cgi?query=chown&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.sbin/chown)|353|C, Bash|||
 command|shell builtin|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/command.html)|||||||
-crontab|maintain crontab files for individual users (V3)|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/crontab.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=crontab&manpath=FreeBSD+13.0-current)||||||
-ctags|create a tags file|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/ctags.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=ctags&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/ctags)|952|C|||
+crontab|maintain crontab files for individual users (V3)|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/crontab.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=crontab&manpath=FreeBSD+13.0-current)|||||Cron|
+ctags|create a tags file|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/ctags.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=ctags&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/ctags)|952|C||Fortran|
 cxref||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/cxref.html)|||||||
-delta||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/delta.html)|||||[jargon](http://www.catb.org/jargon/html/D/delta.html)||
+delta||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/delta.html)|||||[jargon](http://www.catb.org/jargon/html/D/delta.html)|SCCS|
 ed|text editor|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/ed.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=ed&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/ed)|2216|C, Bash, D, REBOL|[jargon](http://www.catb.org/jargon/html/E/ed.html)||
 ex|text editors|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/ex.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=ex&manpath=FreeBSD+13.0-current)||||||
 fc|shell builtin|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/fc.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=fc&manpath=FreeBSD+13.0-current)||||||
 fg|shell builtin|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/fg.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=fg&manpath=FreeBSD+13.0-current)||||||
-fort77||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/fort77.html)|||||||
+fort77||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/fort77.html)||||||Fortran|
 fuser|list IDs of all processes that have one or more files open|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/fuser.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=fuser&manpath=FreeBSD+13.0-current)||||||
-gencat|NLS catalog compiler|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/gencat.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=gencat&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/gencat)|431|C|||
-get||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/get.html)|||||||
+get||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/get.html)||||||SCCS|
 getconf|retrieve standard configuration variables|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/getconf.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=getconf&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/getconf)|344|C, Bash, Awk|||
 hash|shell builtin|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/hash.html)|||||||
 id|return user identity|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/id.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=id&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/id)|343|C|||
@@ -134,23 +134,23 @@ nm|list symbols from object files|[posix](https://pubs.opengroup.org/onlinepubs/
 nohup|invoke a utility immune to hangups|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/nohup.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=nohup&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/nohup)|66|C|||
 pax|read and write file archives and copy directory hierarchies|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/pax.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=pax&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/pax)|6802|C, Perl|||
 pr|print files|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/pr.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=pr&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/pr)|1223|C, Bash|||
-prs||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/prs.html)|||||||
+prs||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/prs.html)||||||SCCS|
 ps|process status|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/ps.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=ps&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/ps)|2028|C|||
-qalter||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/qalter.html)|||||||
-qdel||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/qdel.html)|||||||
-qhold||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/qhold.html)|||||||
-qmove||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/qmove.html)|||||||
-qmsg||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/qmsg.html)|||||||
-qrerun||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/qrerun.html)|||||||
-qrls||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/qrls.html)|||||||
-qselect||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/qselect.html)|||||||
-qsig||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/qsig.html)|||||||
-qstat||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/qstat.html)|||||||
-qsub||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/qsub.html)|||||||
+qalter||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/qalter.html)||||||Cron|
+qdel||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/qdel.html)||||||Cron|
+qhold||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/qhold.html)||||||Cron|
+qmove||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/qmove.html)||||||Cron|
+qmsg||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/qmsg.html)||||||Cron|
+qrerun||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/qrerun.html)||||||Cron|
+qrls||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/qrls.html)||||||Cron|
+qselect||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/qselect.html)||||||Cron|
+qsig||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/qsig.html)||||||Cron|
+qstat||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/qstat.html)||||||Cron|
+qsub||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/qsub.html)||||||Cron|
 renice|alter priority of running processes|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/renice.html)|[man(8)](https://www.freebsd.org/cgi/man.cgi?query=renice&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/renice)|109|C|||
-rmdel||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/rmdel.html)|||||||
-sact||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/sact.html)|||||||
-sccs||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/sccs.html)|||||||
+rmdel||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/rmdel.html)||||||SCCS|
+sact||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/sact.html)||||||SCCS|
+sccs||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/sccs.html)||||||SCCS|
 strip|discard symbols and other data from object files|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/strip.html)|||||||
 stty|set the options for a terminal device interface|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/stty.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=stty&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/stty)|875|C|||
 tabs|set terminal tabs|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/tabs.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=tabs&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/tabs)|147|C|||
@@ -160,11 +160,11 @@ tty|return user's terminal name|[posix](https://pubs.opengroup.org/onlinepubs/96
 ulimit|shell builtin|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/ulimit.html)|||||||
 umask|shell builtin|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/umask.html)|||||||
 unalias|shell builtin|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/unalias.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=unalias&manpath=FreeBSD+13.0-current)||||||
-unget||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/unget.html)|||||||
+unget||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/unget.html)||||||SCCS|
 uucp||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/uucp.html)|||||||
 uustat||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/uustat.html)|||||||
 uux||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/uux.html)|||||||
-val||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/val.html)|||||||
+val||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/val.html)||||||SCCS|
 vi|text editors|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/vi.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=vi&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/vi)|21|C|[jargon](http://www.catb.org/jargon/html/V/vi.html)||
 wait|shell builtin|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/wait.html)|||||||
 who|display who is on the system|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/who.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=who&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/who)|217|C|||
