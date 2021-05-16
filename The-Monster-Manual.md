@@ -182,25 +182,25 @@ Command|Whatis|man|src|SLOC|Languages|Jargon|Comments
 domainname|set or print name of current YP/NIS domain|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=domainname&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/domainname)|40|C||
 getfacl|get ACL information|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=getfacl&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/getfacl)|229|C||
 hostname|set or print name of current host system|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=hostname&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/hostname)|58|C||
+realpath|return resolved physical path|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=realpath&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/realpath)|40|C||
+setfacl|set ACL information|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=setfacl&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/setfacl)|764|C||
+uuidgen|generate universally unique identifiers|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=uuidgen&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/uuidgen)|76|C||
 
 ### Other FreeBSD /bin commands
 Command|Whatis|man|src|SLOC|Languages|Jargon|Comments
 ---|---|---|---|---|---|---|---
-chflags|change file flags|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=chflags&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/chflags)|173|C, Bash|Non portable|
-chio|medium changer control utility|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=chio&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/chio)|777|C|Non portable|
-csh|C shell with file name completion and command line editing|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=csh&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/csh)|147|C|Shell|
-freebsd-version|freebsd-version(1) - print the version and patch level of the installed system|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=freebsd-version&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/freebsd-version)|0||Non portable|
-kenv|dump or modify the kernel environment|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=kenv&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/kenv)|140|C|Non portable|
-pgrep|find or signal processes by name|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=pgrep&manpath=FreeBSD+13.0-current)||||Multi process|
-pkill|find or signal processes by name|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=pkill&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/pkill)|1484|Bash, C||
-pwait|wait for processes to terminate|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=pwait&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/pwait)|357|Bash, C||
-realpath|return resolved physical path|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=realpath&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/realpath)|40|C||
-red|text editor|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=red&manpath=FreeBSD+13.0-current)|||||
-rmail|handle remote mail received via uucp|[man(8)](https://www.freebsd.org/cgi/man.cgi?query=rmail&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/rmail)|0|||
-setfacl|set ACL information|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=setfacl&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/setfacl)|764|C||
-sync|force completion of pending disk writes (flush cache)|[man(8)](https://www.freebsd.org/cgi/man.cgi?query=sync&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/sync)|14|C|[jargon](http://www.catb.org/jargon/html/S/sync.html)|
-tcsh|C shell with file name completion and command line editing|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=tcsh&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/contrib/tcsh)|40933|C, Tcsh, EmacsLisp||
-uuidgen|generate universally unique identifiers|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=uuidgen&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/uuidgen)|76|C||
+chflags|change file flags|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=chflags&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/chflags)|173|C, Bash||Non portable
+chio|medium changer control utility|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=chio&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/chio)|777|C||Non portable
+csh|C shell with file name completion and command line editing|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=csh&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/csh)|147|C||Other shell
+freebsd-version|freebsd-version(1) - print the version and patch level of the installed system|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=freebsd-version&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/freebsd-version)|0|||Non portable
+kenv|dump or modify the kernel environment|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=kenv&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/kenv)|140|C||Non portable
+pgrep|find or signal processes by name|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=pgrep&manpath=FreeBSD+13.0-current)|||||Multi process
+pkill|find or signal processes by name|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=pkill&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/pkill)|1484|Bash, C||Multi process
+pwait|wait for processes to terminate|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=pwait&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/pwait)|357|Bash, C||Multi process
+red|text editor|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=red&manpath=FreeBSD+13.0-current)|||||Editor
+rmail|handle remote mail received via uucp|[man(8)](https://www.freebsd.org/cgi/man.cgi?query=rmail&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/rmail)|0|||UUCP
+sync|force completion of pending disk writes (flush cache)|[man(8)](https://www.freebsd.org/cgi/man.cgi?query=sync&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/sync)|14|C|[jargon](http://www.catb.org/jargon/html/S/sync.html)|System
+tcsh|C shell with file name completion and command line editing|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=tcsh&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/contrib/tcsh)|40933|C, Tcsh, EmacsLisp||Other shell
 
 ## FreeBSD /usr/bin commands
 ### FreeBSD /usr/bin commands selected for reimplementation
