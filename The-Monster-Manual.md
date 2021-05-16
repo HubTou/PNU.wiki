@@ -1,5 +1,7 @@
 # [The Monster Manual](https://en.wikipedia.org/wiki/Monster_Manual)
-This page lists the commands available in POSIX or modern FreeBSD, along with the short description provided by the [whatis](https://www.freebsd.org/cgi/man.cgi?query=whatis)(1) command, links to manual pages in POSIX and FreeBSD, [FreeBSD source code](https://github.com/freebsd/freebsd-src), number of Single Lines of Code (without comments), Languages identified, and eventual [Jargon file](http://www.catb.org/jargon/html/index.html) entry..
+This page lists the commands available in POSIX or modern [FreeBSD](https://www.freebsd.org/), along with the short description provided by the [whatis](https://www.freebsd.org/cgi/man.cgi?query=whatis)(1) command, links to manual pages in POSIX and FreeBSD, [FreeBSD source code](https://github.com/freebsd/freebsd-src), number of Single Lines of Code (without comments), Languages identified, and eventual [Jargon file](http://www.catb.org/jargon/html/index.html) entry..
+
+We also made a selection of commands that would be interesting to reimplement, though it's by no means a limitation to your creativity :-)
 
 ## POSIX commands
 
@@ -177,19 +179,19 @@ yacc|an LALR(1) parser generator|[posix](https://pubs.opengroup.org/onlinepubs/9
 ### FreeBSD /bin commands selected for reimplementation
 Command|Whatis|man|src|SLOC|Languages|Jargon|Comments
 ---|---|---|---|---|---|---|---
+domainname|set or print name of current YP/NIS domain|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=domainname&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/domainname)|40|C||
+getfacl|get ACL information|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=getfacl&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/getfacl)|229|C||
+hostname|set or print name of current host system|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=hostname&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/hostname)|58|C||
 
 ### Other FreeBSD /bin commands
 Command|Whatis|man|src|SLOC|Languages|Jargon|Comments
 ---|---|---|---|---|---|---|---
-chflags|change file flags|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=chflags&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/chflags)|173|C, Bash||
-chio|medium changer control utility|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=chio&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/chio)|777|C||
-csh|C shell with file name completion and command line editing|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=csh&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/csh)|147|C||
-domainname|set or print name of current YP/NIS domain|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=domainname&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/domainname)|40|C||
-freebsd-version|freebsd-version(1) - print the version and patch level of the installed system|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=freebsd-version&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/freebsd-version)|0|||
-getfacl|get ACL information|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=getfacl&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/getfacl)|229|C||
-hostname|set or print name of current host system|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=hostname&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/hostname)|58|C||
-kenv|dump or modify the kernel environment|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=kenv&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/kenv)|140|C||
-pgrep|find or signal processes by name|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=pgrep&manpath=FreeBSD+13.0-current)|||||
+chflags|change file flags|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=chflags&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/chflags)|173|C, Bash|Non portable|
+chio|medium changer control utility|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=chio&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/chio)|777|C|Non portable|
+csh|C shell with file name completion and command line editing|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=csh&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/csh)|147|C|Shell|
+freebsd-version|freebsd-version(1) - print the version and patch level of the installed system|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=freebsd-version&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/freebsd-version)|0||Non portable|
+kenv|dump or modify the kernel environment|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=kenv&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/kenv)|140|C|Non portable|
+pgrep|find or signal processes by name|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=pgrep&manpath=FreeBSD+13.0-current)||||Multi process|
 pkill|find or signal processes by name|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=pkill&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/pkill)|1484|Bash, C||
 pwait|wait for processes to terminate|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=pwait&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/pwait)|357|Bash, C||
 realpath|return resolved physical path|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=realpath&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/realpath)|40|C||
