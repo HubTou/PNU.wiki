@@ -6,6 +6,10 @@ This page lists the commands available in POSIX or modern FreeBSD, along with th
 ### POSIX commands selected for reimplementation
 Command|Whatis|POSIX|man|src|SLOC|Languages|Jargon|Comments
 ---|---|---|---|---|---|---|---|---
+
+### Other POSIX commands
+Command|Whatis|POSIX|man|src|SLOC|Languages|Jargon|Comments
+---|---|---|---|---|---|---|---|---
 admin||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/admin.html)|||||[jargon](http://www.catb.org/jargon/html/A/admin.html)||
 alias||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/alias.html)||[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/alias)|1|Bash|||
 ar|create, modify, and extract from archives|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/ar.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=ar&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/ar)|1082|C|||
@@ -167,10 +171,12 @@ xargs|construct argument list(s) and execute utility|[posix](https://pubs.opengr
 yacc|an LALR(1) parser generator|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/yacc.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=yacc&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/yacc)|6|Bash|||
 zcat|compression/decompression tool using Lempel-Ziv coding (LZ77)|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/zcat.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=zcat&manpath=FreeBSD+13.0-current)||||||
 
-### Other POSIX commands
-
 ## FreeBSD /bin commands
 ### FreeBSD /bin commands selected for reimplementation
+Command|Whatis|man|src|SLOC|Languages|Jargon|Comments
+---|---|---|---|---|---|---|---
+
+### Other FreeBSD /bin commands
 Command|Whatis|man|src|SLOC|Languages|Jargon|Comments
 ---|---|---|---|---|---|---|---
 chflags|change file flags|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=chflags&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/chflags)|173|C, Bash||
@@ -192,10 +198,12 @@ sync|force completion of pending disk writes (flush cache)|[man(8)](https://www.
 tcsh|C shell with file name completion and command line editing|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=tcsh&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/contrib/tcsh)|40933|C, Tcsh, EmacsLisp||
 uuidgen|generate universally unique identifiers|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=uuidgen&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/uuidgen)|76|C||
 
-### Other FreeBSD /bin commands
-
 ## FreeBSD /usr/bin commands
 ### FreeBSD /usr/bin commands selected for reimplementation
+Command|Whatis|man|src|SLOC|Languages|Jargon|Comments
+---|---|---|---|---|---|---|---
+
+### Other FreeBSD /usr/bin commands
 Command|Whatis|man|src|SLOC|Languages|Jargon|Comments
 ---|---|---|---|---|---|---|---
 CC|||||||
@@ -576,5 +584,3 @@ zstdmt|||||||
 zstream|manipulate zfs send streams|[man(8)](https://www.freebsd.org/cgi/man.cgi?query=zstream&manpath=FreeBSD+13.0-current)|||||
 zstreamdump|filter data in zfs send stream|[man(8)](https://www.freebsd.org/cgi/man.cgi?query=zstreamdump&manpath=FreeBSD+13.0-current)|||||
 ztest|was written by the ZFS Developers as a ZFS unit test.|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=ztest&manpath=FreeBSD+13.0-current)|||||
-
-### Other FreeBSD /usr/bin commands
