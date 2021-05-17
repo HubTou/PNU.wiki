@@ -11,3 +11,7 @@ Ideally (but leave this for the future if it's too complicated for the time bein
 * Select an [OSI-approved Open Source License](https://opensource.org/licenses) and put it in a License file.
 * [Clone this repository](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository), make your changes and submit them for inclusion here if you prefer this over the [pnu-project](https://github.com/topics/pnu-project) GitHub topic linking.
 * Eventually, [make a pip package](https://packaging.python.org/tutorials/packaging-projects/) for your entry.
+
+Text to be put somewhere:
+
+The commands below are linked to their latest [FreeBSD man page](https://www.freebsd.org/cgi/man.cgi) (the web site also gives access to a lot of other Unix-like operating systems versions), but you should probably start implementing their simpler (and more testing oriented) [POSIX.1 versions](https://pubs.opengroup.org/onlinepubs/9699919799/idx/utilities.html).
