@@ -1,5 +1,5 @@
 # [The Monster Manual](https://en.wikipedia.org/wiki/Monster_Manual)
-This page lists the commands available in POSIX or modern [FreeBSD](https://www.freebsd.org/), along with the short description provided by the [whatis](https://www.freebsd.org/cgi/man.cgi?query=whatis)(1) command, links to manual pages in POSIX and FreeBSD, [FreeBSD source code](https://github.com/freebsd/freebsd-src), number of Single Lines of Code (without comments), Languages identified, and eventual [Jargon file](http://www.catb.org/jargon/html/index.html) entry..
+This page lists the commands available in POSIX or modern [FreeBSD](https://www.freebsd.org/), along with the short description provided by the [whatis](https://www.freebsd.org/cgi/man.cgi?query=whatis)(1) command, links to manual pages in POSIX and FreeBSD, [FreeBSD source code](https://github.com/freebsd/freebsd-src), number of Single Lines of Code (without comments), languages identified, and eventual [Jargon file](http://www.catb.org/jargon/html/index.html) entry..
 
 We also made a selection of commands that would be interesting to reimplement, though it's by no means a limitation to your creativity :-)
 
