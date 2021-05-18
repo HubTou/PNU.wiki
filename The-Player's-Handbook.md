@@ -8,7 +8,7 @@ However, if you intend to take the full learning curve and eventually publish yo
 ## Selection
 * The first step is to decide on a Unix command to reimplement in Python 3.x.
 * You can use our [suggested list](https://github.com/HubTou/PNU#suggested-tasks-and-progression) in the front page, pick one from our [Monster Manual](https://github.com/HubTou/PNU/wiki/The-Monster-Manual), or just go for any other one (even from other operating systems!) that fits your whims and fancies.
-* If you have selected a [POSIX command](https://pubs.opengroup.org/onlinepubs/9699919799/idx/utilities.html), you can start implementing the [POSIX](https://pubs.opengroup.org/onlinepubs/9699919799/nframe.html) version instead of the latest version. POSIX versions are simpler and more testing oriented.
+* If you have selected a [POSIX command](https://pubs.opengroup.org/onlinepubs/9699919799/idx/utilities.html), you can start implementing the [POSIX.1](https://pubs.opengroup.org/onlinepubs/9699919799/nframe.html) version instead of the latest version available in your favourite Operating System. POSIX versions are simpler and more testing oriented.
 
 ## Coding
 * Aim to be compliant with the [PEP 8 Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/), which you can check with the [pylint](https://www.pylint.org/) utility.
@@ -22,7 +22,7 @@ Back to back testing:
 Portability testing:
 * Also test execution under Windows for the portability goal.
 
-## Dpcumentation
+## Documentation
 * Write some documentation in a README.md file (in [GitHub markdown](https://guides.github.com/features/mastering-markdown/) language) or [man](https://www.freebsd.org/cgi/man.cgi?query=man)ual page (in the newer [mdoc](https://www.freebsd.org/cgi/man.cgi?query=mdoc&sektion=7) or classical [man](https://www.freebsd.org/cgi/man.cgi?query=man&sektion=7) languages).
 
 ## Installation
@@ -44,6 +44,3 @@ Either:
 * Eventually, [make a pip package](https://packaging.python.org/tutorials/packaging-projects/) for your entry.
 
 ## Maintenance
-
-## TODO
-The commands below are linked to their latest [FreeBSD man page](https://www.freebsd.org/cgi/man.cgi) (the web site also gives access to a lot of other Unix-like operating systems versions), but you should probably start implementing their simpler (and more testing oriented) [POSIX.1 versions](https://pubs.opengroup.org/onlinepubs/9699919799/idx/utilities.html).
