@@ -44,6 +44,9 @@ There are 3 kind of tests that you should do:
 * Eventually use [Black](https://github.com/psf/black), "The Uncompromising Code Formatter" utility, to reformat your code in a conventional way, hopefully improving readability by others.
 * [Create a GitHUb account](https://github.com/join?ref_cta=Sign+up).
 
+
+# Ongoing revision from here
+
 Either:
 1. Easy
   * Create a repository
