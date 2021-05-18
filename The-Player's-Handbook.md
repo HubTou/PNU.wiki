@@ -23,11 +23,15 @@ As Mando says
 >> This is the way!
 
 ## Tests
-Back to back testing:
-* Provide a script for testing the new command against the installed one (more on this soon).
-
-Portability testing:
-* Also test execution under Windows for the portability goal.
+There are 3 kind of tests you should do:
+* Security checks:
+  * You can check your code security with the [bandit package](https://pypi.org/project/bandit/) utility.
+* Back to back testing:
+  * You can provide a script for testing your new command against the installed one.
+  * We'll soon provide a dedicated tool to ease making sure that the two commands are performing exactly the same.
+* Portability testing:
+  * You should also test execution under Windows for the portability goal.
+  * The same tool will allow you to compare Windows results with those of your Unix machine.
 
 ## Documentation
 * Write some documentation in a README.md file (in [GitHub markdown](https://guides.github.com/features/mastering-markdown/) language) or [man](https://www.freebsd.org/cgi/man.cgi?query=man)ual page (in the newer [mdoc](https://www.freebsd.org/cgi/man.cgi?query=mdoc&sektion=7) or classical [man](https://www.freebsd.org/cgi/man.cgi?query=man&sektion=7) languages).
