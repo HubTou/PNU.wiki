@@ -19,7 +19,7 @@ However, if you intend to take the full learning curve and eventually publish yo
   * Or the more complex Python [unit testing library](https://docs.python.org/3/library/unittest.html) or the third party [pytest](https://docs.pytest.org/) framework (check this [article](https://blog.j-labs.pl/2019/02/Pytest-why-its-more-popular-than-unittest) for advocacy on this later one).
 * Last but not least, try to follow the [Pythonic](https://realpython.com/learning-paths/writing-pythonic-code/) way, that is to say using Python specific code constructs.
 
-As Mando says
+As Mando says:
 >> This is the way!
 
 ## Tests
