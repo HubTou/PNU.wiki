@@ -1,17 +1,49 @@
 # [The Player's Handbook](https://en.wikipedia.org/wiki/Player%27s_Handbook)
-* Decide on a Unix command to reimplement in Python 3.x (see list below for suggestions).
-* Aim to be compliant with the [PEP 8 Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/), which you can check with the [pylint](https://www.pylint.org/) utility.
-* Eventually use [Black](https://github.com/psf/black), "The Uncompromising Code Formatter" utility, to format your code in a conventional way.
+So you decided to play with us, that's great!
 
-Ideally (but leave this for the future if it's too complicated for the time being):
+If you are in just for fun, the first 2 steps below will be enough for the time being and you can safely skip all the other steps.
+
+However, if you intend to take the full learning curve and eventually publish your work or submit it to the project, please keep on reading.
+
+## Selection
+* The first step is to decide on a Unix command to reimplement in Python 3.x.
+* You can use our suggested list in the front page, pick one from our Monster Manual, or just any other one.
+* If you have selected a POSIX command, you can start implementing the POSIX version instead of the latest version. POSIX versions are simpler and more testing oriented
+
+## Coding
+* Aim to be compliant with the [PEP 8 Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/), which you can check with the [pylint](https://www.pylint.org/) utility.
+* Try to follow the Pythonic way ("This is the way!").
+* Do your unit tests
+
+## Tests
+Back to back testing:
 * Provide a script for testing the new command against the installed one (more on this soon).
+
+Portability testing:
 * Also test execution under Windows for the portability goal.
+
+## Dpcumentation
 * Write some documentation in a README.md file (in [GitHub markdown](https://guides.github.com/features/mastering-markdown/) language) or [man](https://www.freebsd.org/cgi/man.cgi?query=man)ual page (in the newer [mdoc](https://www.freebsd.org/cgi/man.cgi?query=mdoc&sektion=7) or classical [man](https://www.freebsd.org/cgi/man.cgi?query=man&sektion=7) languages).
+
+## Installation
 * Write an installation script or [Makefile](https://www.freebsd.org/cgi/man.cgi?query=makefiles) (check this excellent [tutorial](https://makefiletutorial.com/)).
+
+## Source code publication
 * Select an [OSI-approved Open Source License](https://opensource.org/licenses) and put it in a License file.
-* [Clone this repository](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository), make your changes and submit them for inclusion here if you prefer this over the [pnu-project](https://github.com/topics/pnu-project) GitHub topic linking.
+* Eventually use [Black](https://github.com/psf/black), "The Uncompromising Code Formatter" utility, to format your code in a conventional way.
+* Create a GitHUb account
+
+Either:
+1. Easy
+  * Create a repository
+  * Link your command to the project with the pnu-project topic
+2. Medium
+  * [Clone this repository](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository), make your changes and submit them for inclusion here if you prefer this over the [pnu-project](https://github.com/topics/pnu-project) GitHub topic linking.
+
+## Package publication
 * Eventually, [make a pip package](https://packaging.python.org/tutorials/packaging-projects/) for your entry.
 
-Text to be put somewhere:
+## Maintenance
 
+## TODO
 The commands below are linked to their latest [FreeBSD man page](https://www.freebsd.org/cgi/man.cgi) (the web site also gives access to a lot of other Unix-like operating systems versions), but you should probably start implementing their simpler (and more testing oriented) [POSIX.1 versions](https://pubs.opengroup.org/onlinepubs/9699919799/idx/utilities.html).
