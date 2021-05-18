@@ -23,13 +23,13 @@ As Mando says
 >> This is the way!
 
 ## Tests
-There are 3 kind of tests you should do:
-* Security checks:
+There are 3 kind of tests that you should do:
+* **Security checks**:
   * You can check your code security with the [bandit package](https://pypi.org/project/bandit/) utility.
-* Back to back testing:
+* **Back to back testing**:
   * You can provide a script for testing your new command against the installed one.
   * We'll soon provide a dedicated tool to ease making sure that the two commands are performing exactly the same.
-* Portability testing:
+* **Portability testing**:
   * You should also test execution under Windows for the portability goal.
   * The same tool will allow you to compare Windows results with those of your Unix machine.
 
