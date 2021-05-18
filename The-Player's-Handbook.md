@@ -34,15 +34,15 @@ There are 3 kind of tests that you should do:
   * The same tool will allow you to compare Windows results with those of your Unix machine.
 
 ## Documentation
-* Write some documentation in a README.md file (in [GitHub markdown](https://guides.github.com/features/mastering-markdown/) language) or [man](https://www.freebsd.org/cgi/man.cgi?query=man)ual page (in the newer [mdoc](https://www.freebsd.org/cgi/man.cgi?query=mdoc&sektion=7) or classical [man](https://www.freebsd.org/cgi/man.cgi?query=man&sektion=7) languages).
+* Write some documentation in a README.md file (in [GitHub markdown](https://guides.github.com/features/mastering-markdown/) language) and/or [man](https://www.freebsd.org/cgi/man.cgi?query=man)ual page (in the newer [mdoc](https://www.freebsd.org/cgi/man.cgi?query=mdoc&sektion=7) or classical [man](https://www.freebsd.org/cgi/man.cgi?query=man&sektion=7) languages).
 
 ## Installation
-* Write an installation script or [Makefile](https://www.freebsd.org/cgi/man.cgi?query=makefiles) (check this excellent [tutorial](https://makefiletutorial.com/)).
+* Write an installation script or [Makefile](https://www.freebsd.org/cgi/man.cgi?query=makefiles) (check this excellent [tutorial](https://makefiletutorial.com/) for Makefiles) to install your command and documentation.
 
 ## Source code publication
 * Select an [OSI-approved Open Source License](https://opensource.org/licenses) and put it in a License file.
-* Eventually use [Black](https://github.com/psf/black), "The Uncompromising Code Formatter" utility, to format your code in a conventional way.
-* Create a GitHUb account
+* Eventually use [Black](https://github.com/psf/black), "The Uncompromising Code Formatter" utility, to reformat your code in a conventional way, hopefully improving readability by others.
+* [Create a GitHUb account](https://github.com/join?ref_cta=Sign+up).
 
 Either:
 1. Easy
