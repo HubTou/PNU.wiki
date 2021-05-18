@@ -11,9 +11,16 @@ However, if you intend to take the full learning curve and eventually publish yo
 * If you have selected a [POSIX command](https://pubs.opengroup.org/onlinepubs/9699919799/idx/utilities.html), you can start implementing the [POSIX.1](https://pubs.opengroup.org/onlinepubs/9699919799/nframe.html) version instead of the latest version available in your favourite Operating System. POSIX versions are simpler and more testing oriented.
 
 ## Coding
-* Aim to be compliant with the [PEP 8 Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/), which you can check with the [pylint](https://www.pylint.org/) utility.
-* Try to follow the Pythonic way ("This is the way!").
-* Do your unit tests
+* If you are starting with Python & Unix, check [our tutorials](https://github.com/HubTou/PNU/blob/main/_demos/README.md) first
+* Aim to be compliant with the [PEP 8 Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/).
+  * Though it's a good read, you can also check your code compliance with the [pylint](https://www.pylint.org/) utility, and learn as you go.
+* Do your unit [tests](http://www.catb.org/jargon/html/T/test.html):
+  * There you can use our very simple [debugging and logging tutorial](https://github.com/HubTou/PNU/tree/main/_demos/logging1)
+  * or the more complex Python [unit testing library](https://docs.python.org/3/library/unittest.html) or the third party [pytest](https://docs.pytest.org/) framework (check this [article](https://blog.j-labs.pl/2019/02/Pytest-why-its-more-popular-than-unittest) for advocacy on this later one).
+* Last but not least, try to follow the [Pythonic](https://realpython.com/learning-paths/writing-pythonic-code/) way, that is to say using Python specific code constructs.
+
+As Mando says
+>> This is the way!
 
 ## Tests
 Back to back testing:
