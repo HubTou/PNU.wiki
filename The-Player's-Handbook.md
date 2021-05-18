@@ -1,5 +1,5 @@
 # [The Player's Handbook](https://en.wikipedia.org/wiki/Player%27s_Handbook)
-So you decided to play with us, that's great!
+So you decided to play with us, that's [insanely great](http://www.catb.org/jargon/html/I/insanely-great.html)!
 
 If you are in just for fun, the first 2 steps below will be enough for the time being and you can safely skip all the other steps.
 
@@ -7,8 +7,8 @@ However, if you intend to take the full learning curve and eventually publish yo
 
 ## Selection
 * The first step is to decide on a Unix command to reimplement in Python 3.x.
-* You can use our suggested list in the front page, pick one from our Monster Manual, or just any other one.
-* If you have selected a POSIX command, you can start implementing the POSIX version instead of the latest version. POSIX versions are simpler and more testing oriented
+* You can use our [suggested list](https://github.com/HubTou/PNU#suggested-tasks-and-progression) in the front page, pick one from our [Monster Manual](https://github.com/HubTou/PNU/wiki/The-Monster-Manual), or just go for any other one (even from other operating systems!) that fits your whims and fancies.
+* If you have selected a [POSIX command](https://pubs.opengroup.org/onlinepubs/9699919799/idx/utilities.html), you can start implementing the [POSIX](https://pubs.opengroup.org/onlinepubs/9699919799/nframe.html) version instead of the latest version. POSIX versions are simpler and more testing oriented.
 
 ## Coding
 * Aim to be compliant with the [PEP 8 Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/), which you can check with the [pylint](https://www.pylint.org/) utility.
