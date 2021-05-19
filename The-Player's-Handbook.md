@@ -56,7 +56,8 @@ There are 3 kind of tests that you should do:
 
 ## Maintenance
 * Check the [issues](https://guides.github.com/features/issues/) section of your GitHub repository for bug reports, documentation suggestions, new feature requests. and questions.
-* Eventually correct things and make new releases.
+* If needed, correct things and make new releases.
 
 ## Referencing
-* 
+* The PNU project itself won't include any code, beyond what we use for tutorials.
+* Instead we'll provide an "empty" Python package with dependencies on the best tools identified through the pnu-project GitHub topic or pnu-project PyPi keyword.
