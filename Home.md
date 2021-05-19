@@ -6,5 +6,6 @@ It's meant to be pronounced "Pneu" (tyre in French), a "pun" which seems appropr
 ## Documentation
 1. [The Player's Handbook](https://github.com/HubTou/PNU/wiki/The-Player's-Handbook)
 2. [The Monster Manual](https://github.com/HubTou/PNU/wiki/The-Monster-Manual)
-3. [Forgotten Realms](https://github.com/HubTou/PNU/wiki/Forgotten-Realms) (TODO)
-4. [Wilderness Survival Guide](https://github.com/HubTou/PNU/wiki/Wilderness-Survival-Guide)
+3. [Fiend Folio](https://github.com/HubTou/PNU/wiki/Fiend-Folio)
+4. [Forgotten Realms](https://github.com/HubTou/PNU/wiki/Forgotten-Realms) (TODO)
+5. [Wilderness Survival Guide](https://github.com/HubTou/PNU/wiki/Wilderness-Survival-Guide)
