@@ -25,7 +25,7 @@ As Mando says:
 ## Tests
 There are 3 kind of tests that you should do:
 * **Security checks**:
-  * IT security is the concern of everyone. And it starts with the conception and the coding of your software.
+  * IT security is the concern of everyone. And it starts with the conception and the coding of your software (well even before with hardware or your compiler and interpreters, but [that's another story](https://dl.acm.org/doi/epdf/10.1145/358198.358210)).
   * You can check your code security with the [bandit package](https://pypi.org/project/bandit/) utility.
 * **Back to back testing**:
   * You can provide a script for testing your new command against the installed one.
