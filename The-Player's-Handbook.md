@@ -52,7 +52,7 @@ There are 3 kind of tests that you should do:
 
 ## Package publication
 * Eventually, consider [making a pip package](https://packaging.python.org/tutorials/packaging-projects/) for your entry, so that it can be automatically installed on any Operating System supporting Python.
-* For that you'll need to create an account on [PyPi](https://pypi.org/account/register/) and [TestPyPi](https://test.pypi.org/account/register/).
+* To publish your package, you'll need to create an account on [PyPi](https://pypi.org/account/register/) and [TestPyPi](https://test.pypi.org/account/register/).
 
 ## Maintenance
 * Check the [issues](https://guides.github.com/features/issues/) section of your GitHub repository for bug reports, documentation suggestions, new feature requests. and questions.
