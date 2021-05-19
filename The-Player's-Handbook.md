@@ -36,7 +36,7 @@ There are 3 kind of tests that you should do:
 
 ## Documentation
 * The traditional Unix way for documenting things is to write a [man](https://www.freebsd.org/cgi/man.cgi?query=man)ual page (in the newer [mdoc](https://www.freebsd.org/cgi/man.cgi?query=mdoc&sektion=7) or classical [man](https://www.freebsd.org/cgi/man.cgi?query=man&sektion=7) languages).
-* If you intend to publish your code on GitHub, also consider writing a README.md file (in [Markdown](https://en.wikipedia.org/wiki/Markdown)  language or the [GitHub flavour](https://guides.github.com/features/mastering-markdown/)).
+* If you intend to publish your code on GitHub, also write a README.md file (in [Markdown](https://en.wikipedia.org/wiki/Markdown)  language or the [GitHub flavour](https://guides.github.com/features/mastering-markdown/)).
 * Though probably unneeded when it comes to documenting small Unix commands, if you feel like you could write a novel, consider using the [Read the Docs](https://readthedocs.org/) platform and the [Sphinx](https://www.sphinx-doc.org/) generation tool (which can even generate manu pages). Here's [a link to get you started](https://docs.readthedocs.io/en/stable/intro/getting-started-with-sphinx.html) if it's the path you choose.
 
 ## Installation
