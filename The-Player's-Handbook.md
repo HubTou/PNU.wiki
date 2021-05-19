@@ -55,3 +55,8 @@ There are 3 kind of tests that you should do:
 * For that you'll need to create an account on [PyPi](https://pypi.org/account/register/) and [TestPyPi](https://test.pypi.org/account/register/).
 
 ## Maintenance
+* Check the [issues](https://guides.github.com/features/issues/) section of your GitHub repository for bug reports, documentation suggestions, new feature requests. and questions.
+* Eventually correct things and make new releases.
+
+## Referencing
+* 
