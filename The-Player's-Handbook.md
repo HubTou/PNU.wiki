@@ -47,9 +47,11 @@ There are 3 kind of tests that you should do:
 * Eventually use [Black](https://github.com/psf/black), "The Uncompromising Code Formatter" utility, to reformat your code in a conventional way, hopefully improving readability by others.
 * [Create a GitHub account](https://github.com/join?ref_cta=Sign+up).
 * [Create a repository](https://docs.github.com/en/github/getting-started-with-github/quickstart/create-a-repo) and upload your code inside.
+* [Create a release](https://docs.github.com/en/github/administering-a-repository/releasing-projects-on-github/managing-releases-in-a-repository) for a version of your code.
 * Edit the repository details and add the [pnu-project](https://github.com/topics/pnu-project) topic, which will establish a soft link between your command and the project.
 
 ## Package publication
-* Eventually, [make a pip package](https://packaging.python.org/tutorials/packaging-projects/) for your entry.
+* Eventually, consider [making a pip package](https://packaging.python.org/tutorials/packaging-projects/) for your entry, so that it can be automatically installed on any Operating System supporting Python.
+* For that you'll need to create an account on [PyPi](https://pypi.org/account/register/) and [TestPyPi](https://test.pypi.org/account/register/).
 
 ## Maintenance
