@@ -1,7 +1,7 @@
 # [The Player's Handbook](https://en.wikipedia.org/wiki/Player%27s_Handbook)
 So you decided to play with us, that's [insanely great](http://www.catb.org/jargon/html/I/insanely-great.html)!
 
-If you are in just for fun, the first 2 steps below will be enough for the time being and you can safely skip all the other steps.
+If you are in just for fun, the first 3 steps below will be enough for the time being and you can safely skip all the other steps.
 
 However, if you intend to take the full learning curve and eventually publish your work or submit it to the project, please keep on reading.
 
@@ -25,24 +25,28 @@ As Mando says:
 ## Tests
 There are 3 kind of tests that you should do:
 * **Security checks**:
+  * IT security is the concern of everyone. And it starts with the conception and the coding of your software.
   * You can check your code security with the [bandit package](https://pypi.org/project/bandit/) utility.
 * **Back to back testing**:
   * You can provide a script for testing your new command against the installed one.
-  * We'll soon provide a dedicated tool to ease making sure that the two commands are performing exactly the same.
+  * *We'll soon provide a dedicated tool to ease making sure that the two commands are performing exactly the same*.
 * **Portability testing**:
   * You should also test execution under Windows for the portability goal.
   * The same tool will allow you to compare Windows results with those of your Unix machine.
 
 ## Documentation
-* Write some documentation in a README.md file (in [GitHub markdown](https://guides.github.com/features/mastering-markdown/) language) and/or [man](https://www.freebsd.org/cgi/man.cgi?query=man)ual page (in the newer [mdoc](https://www.freebsd.org/cgi/man.cgi?query=mdoc&sektion=7) or classical [man](https://www.freebsd.org/cgi/man.cgi?query=man&sektion=7) languages).
+* The classical Unix way for documentation is to write a [man](https://www.freebsd.org/cgi/man.cgi?query=man)ual page (in the newer [mdoc](https://www.freebsd.org/cgi/man.cgi?query=mdoc&sektion=7) or classical [man](https://www.freebsd.org/cgi/man.cgi?query=man&sektion=7) languages).
+* If you intend to publish your code on GitHub, also consider writing a README.md file (in [GitHub markdown](https://guides.github.com/features/mastering-markdown/) language).
+* Though probably unneeded when it comes to documenting small Unix commands, if you feel like you could write a novel, consider using the [Read the Docs](https://readthedocs.org/) platform and the [Sphinx](https://www.sphinx-doc.org/) generation tool (which can even generate manu pages). Here's [a link to get you started](https://docs.readthedocs.io/en/stable/intro/getting-started-with-sphinx.html) if it's the path you choose.
 
 ## Installation
-* Write an installation script or [Makefile](https://www.freebsd.org/cgi/man.cgi?query=makefiles) (check this excellent [tutorial](https://makefiletutorial.com/) for Makefiles) to install your command and documentation.
+* Write an installation script or [Makefile](https://www.freebsd.org/cgi/man.cgi?query=makefiles) (check this excellent [tutorial](https://makefiletutorial.com/) for Makefiles) to install your commands and man pages.
+* However, if you need something portable across multiple Operating Systems, you'll have to go for a Python package (more on this later).
 
 ## Source code publication
 * Select an [OSI-approved Open Source License](https://opensource.org/licenses) and put it in a License file.
 * Eventually use [Black](https://github.com/psf/black), "The Uncompromising Code Formatter" utility, to reformat your code in a conventional way, hopefully improving readability by others.
-* [Create a GitHUb account](https://github.com/join?ref_cta=Sign+up).
+* [Create a GitHub account](https://github.com/join?ref_cta=Sign+up).
 
 
 # Ongoing revision from here
