@@ -101,14 +101,14 @@ batch|queue, examine or delete jobs for later execution|[posix](https://pubs.ope
 bg|shell builtin|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/bg.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=bg&manpath=FreeBSD+13.0-current)|||||Multi process|
 c99|standard C language compiler|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/c99.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=c99&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/c99)|66|C||C dev|
 cd|shell builtin|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/cd.html)||||||Shell builtin|
-cflow||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/cflow.html)||||||C dev|
+cflow|generate	a C-language flowgraph|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/cflow.html)||||||C dev|
 chgrp|change group|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/chgrp.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=chgrp&manpath=FreeBSD+13.0-current)|||||Multi user. Maybe?|
 chmod|change file modes|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/chmod.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=chmod&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/chmod)|261|C, Bash||Multi user. Maybe?|
 chown|change file owner and group|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/chown.html)|[man(8)](https://www.freebsd.org/cgi/man.cgi?query=chown&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.sbin/chown)|353|C, Bash||Multi user. Maybe?|
 command|shell builtin|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/command.html)||||||Shell builtin. Maybe?|
 crontab|maintain crontab files for individual users (V3)|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/crontab.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=crontab&manpath=FreeBSD+13.0-current)|||||Cron|
 ctags|create a tags file|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/ctags.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=ctags&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/ctags)|952|C||Fortran|
-cxref||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/cxref.html)||||||C dev|
+cxref|C Cross Referencing & Documenting tool|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/cxref.html)||||||C dev|
 delta||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/delta.html)|||||[jargon](http://www.catb.org/jargon/html/D/delta.html)|SCCS|
 ed|text editor|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/ed.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=ed&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/ed)|2216|C, Bash, D, REBOL|[jargon](http://www.catb.org/jargon/html/E/ed.html)|Editor|
 ex|text editors|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/ex.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=ex&manpath=FreeBSD+13.0-current)|||||Editor|
@@ -154,7 +154,7 @@ qsub||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/qsub.ht
 renice|alter priority of running processes|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/renice.html)|[man(8)](https://www.freebsd.org/cgi/man.cgi?query=renice&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/renice)|109|C||Multi process|
 rmdel||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/rmdel.html)||||||SCCS|
 sact||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/sact.html)||||||SCCS|
-sccs||[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/sccs.html)||||||SCCS|
+sccs|front end for the SCCS subsystem|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/sccs.html)||||||SCCS|
 strip|discard symbols and other data from object files|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/strip.html)||||||Dev|
 stty|set the options for a terminal device interface|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/stty.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=stty&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/bin/stty)|875|C||Terminal|
 tabs|set terminal tabs|[posix](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/tabs.html)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=tabs&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/tabs)|147|C||Terminal|
@@ -210,11 +210,10 @@ apply|apply a command to a set of arguments|[man(1)](https://www.freebsd.org/cgi
 apropos|search manual page databases|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=apropos&manpath=FreeBSD+13.0-current)|||||
 banner|print large banner on printer|[man(6)](https://www.freebsd.org/cgi/man.cgi?query=banner&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/banner)|1086|C|[jargon](http://www.catb.org/jargon/html/B/banner.html)|
 caesar|decrypt caesar ciphers|[man(6)](https://www.freebsd.org/cgi/man.cgi?query=caesar&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/caesar)|77|C, Bash||
-clear|||||||
 col|filter reverse line feeds from input|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=col&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/col)|484|C, Bash||
 colrm|remove columns from a file|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=colrm&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/colrm)|84|C||
 column|columnate lists|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=column&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/column)|242|C||
-cpio|||[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/cpio)|13|Bash||
+cpio|copy files	to and from archives||[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/cpio)|13|Bash||
 dc|dc|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=dc&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/dc)|2124|C, Bash||
 dialog|display dialog boxes from shell scripts|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=dialog&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/contrib/dialog)|16721|C, Perl, Python, Bash||
 egrep|file pattern searcher|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=egrep&manpath=FreeBSD+13.0-current)|||||
@@ -225,8 +224,7 @@ fmt|simple text formatter|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=fmt
 fortune|print a random, hopefully interesting, adage|[man(6)](https://www.freebsd.org/cgi/man.cgi?query=fortune&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/fortune)|1329|C, Python||
 getopt|parse command options|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=getopt&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/getopt)|31|C||
 hd|ASCII, decimal, hexadecimal, octal dump|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=hd&manpath=FreeBSD+13.0-current)|||||
-hexdump|||[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/hexdump)|1418|C, Bash||
-host|||[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/host)|0|||
+hexdump|ASCII, decimal, hexadecimal, octal dump||[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/hexdump)|1418|C, Bash||
 ident|identify RCS keyword string in files|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=ident&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/ident)|169|C, Bash||
 install|install binaries|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=install&manpath=FreeBSD+13.0-current)|||||
 jot|print sequential or random data|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=jot&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/jot)|443|C, Bash||
@@ -253,7 +251,7 @@ seq|print sequences of numbers|[man(1)](https://www.freebsd.org/cgi/man.cgi?quer
 shar|create a shell archive of files|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=shar&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/shar)|33|Bash||
 strfile|create a random access file for storing strings|[man(8)](https://www.freebsd.org/cgi/man.cgi?query=strfile&manpath=FreeBSD+13.0-current)|||||
 sum|display file checksums and block counts|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=sum&manpath=FreeBSD+13.0-current)|||||
-tar|||[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/tar)|13|Bash||
+tar|manipulate tape archives||[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/tar)|13|Bash||
 timeout|run a command with a time limit|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=timeout&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/timeout)|391|C, Bash||
 truncate|truncate or extend the length of files|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=truncate&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/truncate)|359|Bash, C||
 units|conversion calculator|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=units&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/units)|643|C, Bash||
@@ -311,6 +309,7 @@ clang|||[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/clang)|1|
 clang++|||||||
 clang-cpp|clang, c++, cc, CC, clang++, clang-cpp, cpp(1) - the Clang C, C++, and Objective-C compiler|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=clang-cpp&manpath=FreeBSD+13.0-current)|||||
 clang-tblgen|||||||
+clear|terminal capability interface||||||
 compile_et|error table compiler|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=compile_et&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/compile_et)|0|||
 cpp|clang, c++, cc, CC, clang++, clang-cpp, cpp(1) - the Clang C, C++, and Objective-C compiler|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=cpp&manpath=FreeBSD+13.0-current)|||||
 cpuset|configure processor sets|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=cpuset&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/cpuset)|332|C||
@@ -352,8 +351,9 @@ gunzip|compression/decompression tool using Lempel-Ziv coding (LZ77)|[man(1)](ht
 gzcat|compression/decompression tool using Lempel-Ziv coding (LZ77)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=gzcat&manpath=FreeBSD+13.0-current)|||||
 gzexe|create auto-decompressing executables|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=gzexe&manpath=FreeBSD+13.0-current)|||||
 gzip|compression/decompression tool using Lempel-Ziv coding (LZ77)|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=gzip&manpath=FreeBSD+13.0-current)|[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/gzip)|2753|C||
+host|DNS lookup	utility||[src](https://github.com/freebsd/freebsd-src/tree/main/usr.bin/host)|0|||
 hxtool|||||||
-ibstat|||||||
+ibstat|open InfiniBand diagnostics||||||
 ibv_asyncwatch|display asynchronous events|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=ibv_asyncwatch&manpath=FreeBSD+13.0-current)|||||
 ibv_devices|list RDMA devices|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=ibv_devices&manpath=FreeBSD+13.0-current)|||||
 ibv_devinfo|query RDMA devices|[man(1)](https://www.freebsd.org/cgi/man.cgi?query=ibv_devinfo&manpath=FreeBSD+13.0-current)|||||
