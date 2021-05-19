@@ -13,7 +13,7 @@ However, if you intend to take the full learning curve and eventually publish yo
 ## Coding
 * If you are starting with Python & Unix, check [our tutorials](https://github.com/HubTou/PNU/blob/main/_demos/README.md) first.
 * Aim to be compliant with the [PEP 8 Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/).
-  * Though it's a good read, you can also check your code compliance with the [pylint](https://www.pylint.org/) utility, and learn as you go.
+  * Though it's a good read, you can also just check your code compliance with the [pylint](https://www.pylint.org/) utility, and learn as you go.
 * Do your unit [tests](http://www.catb.org/jargon/html/T/test.html):
   * There you can use our very simple [debugging and logging tutorial](https://github.com/HubTou/PNU/tree/main/_demos/logging1), which we suggest.
   * Or the more complex Python [unit testing library](https://docs.python.org/3/library/unittest.html) or the third party [pytest](https://docs.pytest.org/) framework (check this [article](https://blog.j-labs.pl/2019/02/Pytest-why-its-more-popular-than-unittest) for advocacy on this later one).
