@@ -60,4 +60,5 @@ There are 3 kind of tests that you should do:
 
 ## Referencing
 * The PNU project itself won't include any code, beyond what we use for tutorials.
-* Instead we'll provide an "empty" Python package with dependencies on the best tools identified through the pnu-project GitHub topic or pnu-project PyPi keyword.
+* Instead we'll provide an "empty" Python package with dependencies on the best tools identified through the [pnu-project](https://github.com/topics/pnu-project) GitHub topic or [pnu-project](https://pypi.org/search/?q=pnu-project) PyPi keyword.
+* If there are multiple implementations to choose from for a peculiar utility, the one that will be referenced will be the first, most complete one. On your marks, get set, go!
