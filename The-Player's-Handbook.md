@@ -17,7 +17,7 @@ However, if you intend to take the full learning curve and eventually publish yo
 * Do your unit [tests](http://www.catb.org/jargon/html/T/test.html):
   * There you can use our very simple [debugging and logging tutorial](https://github.com/HubTou/PNU/tree/main/_demos/logging1), which we suggest.
   * Or the more complex Python [unit testing library](https://docs.python.org/3/library/unittest.html) or the third party [pytest](https://docs.pytest.org/) framework (check this [article](https://blog.j-labs.pl/2019/02/Pytest-why-its-more-popular-than-unittest) for advocacy on this later one).
-* Last but not least, try to follow the [Pythonic](https://realpython.com/learning-paths/writing-pythonic-code/) way, that is to say using Python specific code constructs.
+* Last but not least, try to follow the [Pythonic](https://realpython.com/learning-paths/writing-pythonic-code/) way, that is to say using Python specific code constructs (loops, list comprehension and so on...).
 
 As Mando says:
 >> This is the way!
@@ -35,8 +35,8 @@ There are 3 kind of tests that you should do:
   * The same tool will allow you to compare Windows results with those of your Unix machine.
 
 ## Documentation
-* The classical Unix way for documentation is to write a [man](https://www.freebsd.org/cgi/man.cgi?query=man)ual page (in the newer [mdoc](https://www.freebsd.org/cgi/man.cgi?query=mdoc&sektion=7) or classical [man](https://www.freebsd.org/cgi/man.cgi?query=man&sektion=7) languages).
-* If you intend to publish your code on GitHub, also consider writing a README.md file (in [GitHub markdown](https://guides.github.com/features/mastering-markdown/) language).
+* The traditional Unix way for documenting things is to write a [man](https://www.freebsd.org/cgi/man.cgi?query=man)ual page (in the newer [mdoc](https://www.freebsd.org/cgi/man.cgi?query=mdoc&sektion=7) or classical [man](https://www.freebsd.org/cgi/man.cgi?query=man&sektion=7) languages).
+* If you intend to publish your code on GitHub, also consider writing a README.md file (in [Markdown](https://en.wikipedia.org/wiki/Markdown)  language or the [GitHub flavour](https://guides.github.com/features/mastering-markdown/)).
 * Though probably unneeded when it comes to documenting small Unix commands, if you feel like you could write a novel, consider using the [Read the Docs](https://readthedocs.org/) platform and the [Sphinx](https://www.sphinx-doc.org/) generation tool (which can even generate manu pages). Here's [a link to get you started](https://docs.readthedocs.io/en/stable/intro/getting-started-with-sphinx.html) if it's the path you choose.
 
 ## Installation
