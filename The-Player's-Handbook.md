@@ -36,9 +36,8 @@ There are 3 kind of tests that you should do:
 
 ## Documentation
 * The traditional Unix way for documenting things is to write a [man](https://www.freebsd.org/cgi/man.cgi?query=man)ual page (in the newer [mdoc](https://www.freebsd.org/cgi/man.cgi?query=mdoc&sektion=7) or classical [man](https://www.freebsd.org/cgi/man.cgi?query=man&sektion=7) languages).
-* If you intend to publish your code on GitHub, also write a README.md file (in [Markdown](https://en.wikipedia.org/wiki/Markdown)  language or the [GitHub flavour](https://guides.github.com/features/mastering-markdown/)).
-* Though probably unneeded when it comes to documenting small Unix commands, if you feel like you could write a novel, consider using the [Read the Docs](https://readthedocs.org/) platform and the [Sphinx](https://www.sphinx-doc.org/) generation tool (which can even generate manu pages). Here's [a link to get you started](https://docs.readthedocs.io/en/stable/intro/getting-started-with-sphinx.html) if it's the path you choose.
-
+* If you intend to publish your code on GitHub, also write a README.md file (in the [GitHub flavour](https://guides.github.com/features/mastering-markdown/) of the [Markdown](https://en.wikipedia.org/wiki/Markdown) language).
+* Though probably unneeded when it comes to documenting small Unix commands, if you feel like you could write a novel, consider using the [Read the Docs](https://readthedocs.org/) platform and the [Sphinx](https://www.sphinx-doc.org/) generation tool (which can even generate manual pages). Here's a [link to get you started](https://docs.readthedocs.io/en/stable/intro/getting-started-with-sphinx.html) if it's the path you choose.
 ## Installation
 * Write an installation script or [Makefile](https://www.freebsd.org/cgi/man.cgi?query=makefiles) (check this excellent [tutorial](https://makefiletutorial.com/) for Makefiles) to install your commands and man pages.
 * However, if you need something portable across multiple Operating Systems, you'll have to go for a Python package (more on this later).
@@ -47,16 +46,8 @@ There are 3 kind of tests that you should do:
 * Select an [OSI-approved Open Source License](https://opensource.org/licenses) and put it in a License file.
 * Eventually use [Black](https://github.com/psf/black), "The Uncompromising Code Formatter" utility, to reformat your code in a conventional way, hopefully improving readability by others.
 * [Create a GitHub account](https://github.com/join?ref_cta=Sign+up).
-
-
-# Ongoing revision from here
-
-Either:
-1. Easy
-  * Create a repository
-  * Link your command to the project with the pnu-project topic
-2. Medium
-  * [Clone this repository](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository), make your changes and submit them for inclusion here if you prefer this over the [pnu-project](https://github.com/topics/pnu-project) GitHub topic linking.
+* [Create a repository](https://docs.github.com/en/github/getting-started-with-github/quickstart/create-a-repo) and upload your code inside.
+* Edit the repository details and add the [pnu-project](https://github.com/topics/pnu-project) topic, which will establish a soft link between your command and the project.
 
 ## Package publication
 * Eventually, [make a pip package](https://packaging.python.org/tutorials/packaging-projects/) for your entry.
