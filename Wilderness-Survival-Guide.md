@@ -31,3 +31,5 @@ Years | Name | Windows Version | Comments
 Let's [discuss about it](https://github.com/HubTou/PNU/discussions) if you think I've forgotten other significant ones!
 
 Of course you can also select any real Unix-like system and run it under Windows on [VirtualBox](https://www.virtualbox.org/).
+
+And one day, when the PNU project has made significant progress, you'll be able to enjoy a FreeBSD Subsystem for Windows (FSW).
