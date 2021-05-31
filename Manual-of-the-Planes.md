@@ -1,7 +1,7 @@
 # [Manual of the Planes](https://en.wikipedia.org/wiki/Manual_of_the_Planes)
 We can also implement commands from other Operating Systems, Unix heirs such as [Plan 9](https://fr.wikipedia.org/wiki/Plan_9_from_Bell_Labs) or [Inferno](https://fr.wikipedia.org/wiki/Inferno_(syst%C3%A8me_d%27exploitation)), DOS and even Windows command line tools!
 
-See here for command lists for other operating systems:
+See here for commands lists and manuals for other operating systems:
 * [Plan 9 from Bell Labs current distribution](http://man.cat-v.org/plan_9/1/)
 * [Plan B](http://man.cat-v.org/plan_b/1/)
 * [Inferno - Vitanuova’s Fourth Edition current distribution](http://man.cat-v.org/inferno/1/)
