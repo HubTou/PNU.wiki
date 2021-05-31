@@ -9,5 +9,5 @@ It's meant to be pronounced "Pneu" (tyre in French), a "pun" which seems appropr
 2. [The Monster Manual](https://github.com/HubTou/PNU/wiki/The-Monster-Manual) - the master / target list of commands
 3. [Fiend Folio](https://github.com/HubTou/PNU/wiki/Fiend-Folio) - additional interesting commands
 4. [Forgotten Realms](https://github.com/HubTou/PNU/wiki/Forgotten-Realms) (TODO) - deprecated commands to be resurrected
-5. [Manual of the Planes](https://github.com/HubTou/PNU/wiki/Manual-of-the-Planes) (TODO) - commands for non Unix operating systems
+5. [Manual of the Planes](https://github.com/HubTou/PNU/wiki/Manual-of-the-Planes) - commands for non Unix operating systems
 6. [Wilderness Survival Guide](https://github.com/HubTou/PNU/wiki/Wilderness-Survival-Guide) - Unix commands on Windows systems
