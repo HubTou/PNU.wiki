@@ -113,9 +113,6 @@ Plus some which are still in modern BSD systems:
 ## Commands that disappeared between Unix 8th (1985) and 10th (1989) editions
 Command|Whatis|Man
 -------|------|---
-DB|database command interface|[man(1)](http://man.cat-v.org/unix-8th/1/DB)
-DBcp|database copy|[man(1)](http://man.cat-v.org/unix-8th/1/DBcp)
-DBcvt|convert a database file between 3B and VAX formats|[man(1)](http://man.cat-v.org/unix-8th/1/DBcvt)
 altran|language for algebraic manipulation|[man(1)](http://man.cat-v.org/unix-8th/1/altran)
 back|backgammon|[man(6)](http://man.cat-v.org/unix-8th/6/back)
 basic, bas, bite|Basic language interpreters|[man(1)](http://man.cat-v.org/unix-8th/1/basic)
