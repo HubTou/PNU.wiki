@@ -25,15 +25,12 @@ tap|manipulate DECtape|[man(1)](http://man.cat-v.org/unix-1st/1/tap)
 tm|provide time information|[man(1)](http://man.cat-v.org/unix-1st/1/tm)
 un|undefined symbols|[man(1)](http://man.cat-v.org/unix-1st/1/un)
 
-Plus some which are still in modern BSD systems.
-
-Command|Whatis|Man
--------|------|---
-bcd|binary coded decimal conversion|[man(1)](http://man.cat-v.org/unix-1st/1/bcd)
-hup|hang up typewriter|[man(1)](http://man.cat-v.org/unix-1st/1/hup)
-stat|get file status|[man(1)](http://man.cat-v.org/unix-1st/1/stat)
-sum|sum file|[man(1)](http://man.cat-v.org/unix-1st/1/sum)
-type|type on 2741|[man(1)](http://man.cat-v.org/unix-1st/1/type)
+Plus some which are still in modern BSD system:
+[bcd(1)](http://man.cat-v.org/unix-1st/1/bcd)
+[hup(1)](http://man.cat-v.org/unix-1st/1/hup)
+[stat(1)](http://man.cat-v.org/unix-1st/1/stat)
+[sum(1)](http://man.cat-v.org/unix-1st/1/sum)
+[type(1)](http://man.cat-v.org/unix-1st/1/type)
 
 ## Commands that disappeared between Unix 6th (1975) and 7th (1979) editions
 Command|Whatis|Man
@@ -59,24 +56,21 @@ speak|word to voice translator|[man(6)](http://man.cat-v.org/unix-6th/6/speak)
 tmg|compiler-compiler|[man(6)](http://man.cat-v.org/unix-6th/6/tmg)
 typo|find possible typos|[man(1)](http://man.cat-v.org/unix-6th/1/typo)
 
-Plus some which are still in modern BSD systems.
-
-Command|Whatis|Man
--------|------|---
-chdir|change working directory|[man(1)](http://man.cat-v.org/unix-6th/1/chdir)
-chgrp|change group|[man(8)](http://man.cat-v.org/unix-6th/8/chgrp)
-exit|terminate command file|[man(1)](http://man.cat-v.org/unix-6th/1/exit)
-glob|generate command arguments|[man(8)](http://man.cat-v.org/unix-6th/8/glob)
-goto|command transfer|[man(1)](http://man.cat-v.org/unix-6th/1/goto)
-if|conditional command|[man(1)](http://man.cat-v.org/unix-6th/1/if)
-lpd|line printer daemon|[man(8)](http://man.cat-v.org/unix-6th/8/lpd)
-neqn|typeset mathematics on terminal|[man(1)](http://man.cat-v.org/unix-6th/1/neqn)
-nohup|run a command immune to hangups|[man(1)](http://man.cat-v.org/unix-6th/1/nohup)
-nroff|format text|[man(1)](http://man.cat-v.org/unix-6th/1/nroff)
-primes|print all primes larger than somewhat|[man(6)](http://man.cat-v.org/unix-6th/6/primes)
-rmdir|remove directory|[man(1)](http://man.cat-v.org/unix-6th/1/rmdir)
-shift|adjust Shell arguments|[man(1)](http://man.cat-v.org/unix-6th/1/shift)
-umount|dismount file system|[man(8)](http://man.cat-v.org/unix-6th/8/umount)
+Plus some which are still in modern BSD systems:
+[chdir(1)](http://man.cat-v.org/unix-6th/1/chdir)
+[chgrp(8)](http://man.cat-v.org/unix-6th/8/chgrp)
+[exit(1)](http://man.cat-v.org/unix-6th/1/exit)
+[glob(8)](http://man.cat-v.org/unix-6th/8/glob)
+[goto(1)](http://man.cat-v.org/unix-6th/1/goto)
+[if(1)](http://man.cat-v.org/unix-6th/1/if)
+[lpd(8)](http://man.cat-v.org/unix-6th/8/lpd)
+[neqn(1)](http://man.cat-v.org/unix-6th/1/neqn)
+[nohup(1)](http://man.cat-v.org/unix-6th/1/nohup)
+[nroff(1)](http://man.cat-v.org/unix-6th/1/nroff)
+[primes(6)](http://man.cat-v.org/unix-6th/6/primes)
+[rmdir(1)](http://man.cat-v.org/unix-6th/1/rmdir)
+[shift(1)](http://man.cat-v.org/unix-6th/1/shift)
+[umount(8)](http://man.cat-v.org/unix-6th/8/umount)
 
 ## Commands that disappeared between Unix 7th (1979) and 8th (1985) editions
 Command|Whatis|Man
@@ -104,20 +98,17 @@ tp|manipulate tape archive|[man(1)](http://man.cat-v.org/unix-7th/1/tp)
 ttt, cubic|tic-tac-toe|[man(6)](http://man.cat-v.org/unix-7th/6/ttt)
 hangman, words|word games|[man(6)](http://man.cat-v.org/unix-7th/6/words)
 
-Plus some which are still in modern BSD systems.
-
-Command|Whatis|Man
--------|------|---
-backgammon|the game|[man(6)](http://man.cat-v.org/unix-7th/6/backgammon)
-cd|change working directory|[man(1)](http://man.cat-v.org/unix-7th/1/cd)
-col|filter reverse line feeds|[man(1)](http://man.cat-v.org/unix-7th/1/col)
-crash|what to do when the system crashes|[man(8)](http://man.cat-v.org/unix-7th/8/crash)
-dump|incremental file system dump|[man(1)](http://man.cat-v.org/unix-7th/1/dump)
-lorder|find ordering relation for an object library|[man(1)](http://man.cat-v.org/unix-7th/1/lorder)
-roff|format text|[man(1)](http://man.cat-v.org/unix-7th/1/roff)
-units|conversion program|[man(1)](http://man.cat-v.org/unix-7th/1/units)
-wait|await completion of process|[man(1)](http://man.cat-v.org/unix-7th/1/wait)
-wump|the game of hunt-the-wumpus|[man(6)](http://man.cat-v.org/unix-7th/6/wump)
+Plus some which are still in modern BSD systems:
+[backgammon(6)](http://man.cat-v.org/unix-7th/6/backgammon)
+[cd(1)](http://man.cat-v.org/unix-7th/1/cd)
+[col(1)](http://man.cat-v.org/unix-7th/1/col)
+[crash(8)](http://man.cat-v.org/unix-7th/8/crash)
+[dump(1)](http://man.cat-v.org/unix-7th/1/dump)
+[lorder(1)](http://man.cat-v.org/unix-7th/1/lorder)
+[roff(1)](http://man.cat-v.org/unix-7th/1/roff)
+[units(1)](http://man.cat-v.org/unix-7th/1/units)
+[wait(1)](http://man.cat-v.org/unix-7th/1/wait)
+[wump(6)](http://man.cat-v.org/unix-7th/6/wump)
 
 ## Commands that disappeared between Unix 8th (1985) and 10th (1989) editions
 Command|Whatis|Man
@@ -189,42 +180,39 @@ uuxqt|execute remote command requests|[man(8)](http://man.cat-v.org/unix-8th/8/u
 visi|mathematical spreadsheet|[man(1)](http://man.cat-v.org/unix-8th/1/visi)
 xsend, xget, enroll|secret mail|[man(1)](http://man.cat-v.org/unix-8th/1/xsend)
 
-Plus some which are still in modern BSD systems.
-
-Command|Whatis|Man
--------|------|---
-mail|send or receive mail|[man(1)](http://man.cat-v.org/unix-8th/1/Mail)
-adventure, zork, aardvark, rogue, wump|dungeon-exploration|[man(6)](http://man.cat-v.org/unix-8th/6/adventure)
-arithmetic|drill in number facts|[man(6)](http://man.cat-v.org/unix-8th/6/arithmetic)
-asa|interpret ASA control characters|[man(1)](http://man.cat-v.org/unix-8th/1/asa)
-atc|air traffic controller|[man(6)](http://man.cat-v.org/unix-8th/6/atc)
-banner, rot, rnd, bigp|print in large type|[man(6)](http://man.cat-v.org/unix-8th/6/banner)
-bcd, ppt|convert to antique media|[man(6)](http://man.cat-v.org/unix-8th/6/bcd)
-boggle, hangman, scrabble|word games|[man(6)](http://man.cat-v.org/unix-8th/6/boggle)
-clear|clear terminal screen|[man(1)](http://man.cat-v.org/unix-8th/1/clear)
-compress, uncompress, zcat|compress and uncompress files|[man(1)](http://man.cat-v.org/unix-8th/1/compress)
-df|disk free|[man(1)](http://man.cat-v.org/unix-8th/1/df)
-diff3|3-way differential file comparison|[man(1)](http://man.cat-v.org/unix-8th/1/diff3)
-fortune|cookies|[man(6)](http://man.cat-v.org/unix-8th/6/fortune)
-grep, egrep, fgrep|search a file for a pattern|[man(1)](http://man.cat-v.org/unix-8th/1/grep)
-iostat, load, dkstat|report I/O and CPU statistics|[man(1)](http://man.cat-v.org/unix-8th/1/iostat)
-last|report recent logins|[man(1)](http://man.cat-v.org/unix-8th/1/last)
-ln|make links|[man(1)](http://man.cat-v.org/unix-8th/1/ln)
-lpd|line printer daemon|[man(8)](http://man.cat-v.org/unix-8th/8/lpd)
-lpr|line printer spooler|[man(1)](http://man.cat-v.org/unix-8th/1/lpr)
-mesg|permit or deny messages|[man(1)](http://man.cat-v.org/unix-8th/1/mesg)
-mille|card game|[man(6)](http://man.cat-v.org/unix-8th/6/mille)
-mv|move or rename files and directories|[man(1)](http://man.cat-v.org/unix-8th/1/mv)
-number|convert Arabic numerals to English|[man(1)](http://man.cat-v.org/unix-8th/1/number)
-od|octal dump|[man(1)](http://man.cat-v.org/unix-8th/1/od)
-quiz|test your knowledge|[man(6)](http://man.cat-v.org/unix-8th/6/quiz)
-ranlib|convert archives to random libraries|[man(1)](http://man.cat-v.org/unix-8th/1/ranlib)
-renice|alter priority of running process by changing nice|[man(8)](http://man.cat-v.org/unix-8th/8/renice)
-rmdir|unlink directory|[man(8)](http://man.cat-v.org/unix-8th/8/rmdir)
-snake, worm|display chase games|[man(6)](http://man.cat-v.org/unix-8th/6/snake)
-telnet|user interface to the telnet protocol|[man(1)](http://man.cat-v.org/unix-8th/1/telnet)
-touch|set file modification date|[man(1)](http://man.cat-v.org/unix-8th/1/touch)
-trek, ogre, sol, warp, sail|war games|[man(6)](http://man.cat-v.org/unix-8th/6/trek)
-tset|set terminal modes|[man(1)](http://man.cat-v.org/unix-8th/1/tset)
-worms, hanoi, rain|silly demos|[man(6)](http://man.cat-v.org/unix-8th/6/worms)
-xstr|preprocessor for sharing strings in C programs|[man(8)](http://man.cat-v.org/unix-8th/8/xstr)
+Plus some which are still in modern BSD systems:
+[mail(1)](http://man.cat-v.org/unix-8th/1/Mail)
+[adventure, zork, aardvark, rogue, wump(6)](http://man.cat-v.org/unix-8th/6/adventure)
+[arithmetic(6)](http://man.cat-v.org/unix-8th/6/arithmetic)
+[asa(1)](http://man.cat-v.org/unix-8th/1/asa)
+[atc(6)](http://man.cat-v.org/unix-8th/6/atc)
+[banner, rot, rnd, bigp(6)](http://man.cat-v.org/unix-8th/6/banner)
+[bcd, ppt(6)](http://man.cat-v.org/unix-8th/6/bcd)
+[boggle, hangman, scrabble(6)](http://man.cat-v.org/unix-8th/6/boggle)
+[clear(1)](http://man.cat-v.org/unix-8th/1/clear)
+[compress, uncompress, zcat(1)](http://man.cat-v.org/unix-8th/1/compress)
+[df(1)](http://man.cat-v.org/unix-8th/1/df)
+[diff3(1)](http://man.cat-v.org/unix-8th/1/diff3)
+[fortune(6)](http://man.cat-v.org/unix-8th/6/fortune)
+[grep, egrep, fgrep(1)](http://man.cat-v.org/unix-8th/1/grep)
+[iostat, load, dkstat(1)](http://man.cat-v.org/unix-8th/1/iostat)
+[last(1)](http://man.cat-v.org/unix-8th/1/last)
+[ln(1)](http://man.cat-v.org/unix-8th/1/ln)
+[lpd(8)](http://man.cat-v.org/unix-8th/8/lpd)
+[lpr(1)](http://man.cat-v.org/unix-8th/1/lpr)
+[mesg(1)](http://man.cat-v.org/unix-8th/1/mesg)
+[mille(6)](http://man.cat-v.org/unix-8th/6/mille)
+[mv(1)](http://man.cat-v.org/unix-8th/1/mv)
+[number(1)](http://man.cat-v.org/unix-8th/1/number)
+[od(1)](http://man.cat-v.org/unix-8th/1/od)
+[quiz(6)](http://man.cat-v.org/unix-8th/6/quiz)
+[ranlib(1)](http://man.cat-v.org/unix-8th/1/ranlib)
+[renice(8)](http://man.cat-v.org/unix-8th/8/renice)
+[rmdir(8)](http://man.cat-v.org/unix-8th/8/rmdir)
+[snake, worm(6)](http://man.cat-v.org/unix-8th/6/snake)
+[telnet(1)](http://man.cat-v.org/unix-8th/1/telnet)
+[touch(1)](http://man.cat-v.org/unix-8th/1/touch)
+[trek, ogre, sol, warp, sail(6)](http://man.cat-v.org/unix-8th/6/trek)
+[tset(1)](http://man.cat-v.org/unix-8th/1/tset)
+[worms, hanoi, rain(6)](http://man.cat-v.org/unix-8th/6/worms)
+[xstr(8)](http://man.cat-v.org/unix-8th/8/xstr)
