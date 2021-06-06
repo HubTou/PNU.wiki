@@ -2,7 +2,7 @@
 A lot of Unix command were deprecated and disappeared along the years.
 This place will list some of them for possible resurrection.
 
-## Commands that disappeared between Unix 1st and 6th editions
+## Commands that disappeared between Unix 1st (1971) and 6th (1975) editions
 Command|Whatis|Man
 -------|------|---
 B|language|[man(1)](http://man.cat-v.org/unix-1st/1/b)
