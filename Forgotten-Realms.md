@@ -77,3 +77,44 @@ primes|print all primes larger than somewhat|[man(6)](http://man.cat-v.org/unix-
 rmdir|remove directory|[man(1)](http://man.cat-v.org/unix-6th/1/rmdir)
 shift|adjust Shell arguments|[man(1)](http://man.cat-v.org/unix-6th/1/shift)
 umount|dismount file system|[man(8)](http://man.cat-v.org/unix-6th/8/umount)
+
+## Commands that disappeared between Unix 7th (1979) and 8th (1985) editions
+Command|Whatis|Man
+-------|------|---
+arcv|convert archives to new format|[man(1)](http://man.cat-v.org/unix-7th/1/arcv)
+backgammon|the game|[man(6)](http://man.cat-v.org/unix-7th/6/backgammon)
+bas|basic|[man(1)](http://man.cat-v.org/unix-7th/1/bas)
+bj|the game of black jack|[man(6)](http://man.cat-v.org/unix-7th/6/bj)
+boot|startup procedures|[man(8)](http://man.cat-v.org/unix-7th/8/boot)
+checkers|game|[man(6)](http://man.cat-v.org/unix-7th/6/checkers)
+chess|the game of chess|[man(6)](http://man.cat-v.org/unix-7th/6/chess)
+dcheck|file system directory consistency check|[man(1)](http://man.cat-v.org/unix-7th/1/dcheck)
+dumpdir|print the names of files on a dump tape|[man(1)](http://man.cat-v.org/unix-7th/1/dumpdir)
+lookall|look through all text files on UNIX|[man(1)](http://man.cat-v.org/unix-7th/1/lookall)
+maze|generate a maze problem|[man(6)](http://man.cat-v.org/unix-7th/6/maze)
+mkconf|generate configuration tables|[man(1)](http://man.cat-v.org/unix-7th/1/mkconf)
+moo|guessing game|[man(6)](http://man.cat-v.org/unix-7th/6/moo)
+ncheck|generate names from i-numbers|[man(1)](http://man.cat-v.org/unix-7th/1/ncheck)
+prep|prepare text for statistical processing|[man(1)](http://man.cat-v.org/unix-7th/1/prep)
+pubindex|make inverted bibliographic index|[man(1)](http://man.cat-v.org/unix-7th/1/pubindex)
+restor|incremental file system restore|[man(1)](http://man.cat-v.org/unix-7th/1/restor)
+reversi|a game of dramatic reversals|[man(6)](http://man.cat-v.org/unix-7th/6/reversi)
+spline|interpolate smooth curve|[man(1)](http://man.cat-v.org/unix-7th/1/spline)
+tc|photypesetter simulator|[man(1)](http://man.cat-v.org/unix-7th/1/tc)
+tp|manipulate tape archive|[man(1)](http://man.cat-v.org/unix-7th/1/tp)
+ttt, cubic|tic-tac-toe|[man(6)](http://man.cat-v.org/unix-7th/6/ttt)
+hangman, words|word games|[man(6)](http://man.cat-v.org/unix-7th/6/words)
+wump|the game of hunt-the-wumpus|[man(6)](http://man.cat-v.org/unix-7th/6/wump)
+
+Plus some which are still in modern BSD systems.
+
+Command|Whatis|Man
+-------|------|---
+cd|change working directory|[man(1)](http://man.cat-v.org/unix-7th/1/cd)
+col|filter reverse line feeds|[man(1)](http://man.cat-v.org/unix-7th/1/col)
+crash|what to do when the system crashes|[man(8)](http://man.cat-v.org/unix-7th/8/crash)
+dump|incremental file system dump|[man(1)](http://man.cat-v.org/unix-7th/1/dump)
+lorder|find ordering relation for an object library|[man(1)](http://man.cat-v.org/unix-7th/1/lorder)
+roff|format text|[man(1)](http://man.cat-v.org/unix-7th/1/roff)
+units|conversion program|[man(1)](http://man.cat-v.org/unix-7th/1/units)
+wait|await completion of process|[man(1)](http://man.cat-v.org/unix-7th/1/wait)
