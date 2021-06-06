@@ -27,6 +27,8 @@ tm|provide time information|[man(1)](http://man.cat-v.org/unix-1st/1/tm)
 type|type on 2741|[man(1)](http://man.cat-v.org/unix-1st/1/type)
 un|undefined symbols|[man(1)](http://man.cat-v.org/unix-1st/1/un)
 
+Plus bcd, sum and stat, which are still in modern BSD systems.
+
 ## Commands that disappeared between Unix 6th (1975) and 7th (1979) editions
 Command|Whatis|Man
 -------|------|---
