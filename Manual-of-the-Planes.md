@@ -7,3 +7,4 @@ See here for commands lists and manuals for other operating systems:
 * [Inferno - Vitanuova’s Fourth Edition current distribution](http://man.cat-v.org/inferno/1/)
 * [Windows 8.1 -> Server 2019 command-line reference](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/windows-commands) : check this one!
 * [MS-DOS 6](https://docs.microsoft.com/en-us/previous-versions/tn-archive/cc722862(v=technet.10))
+* [Apple II DOS](https://vintageapple.org/apple_ii/pdf/Apple_II_DOS_Users_Manual_1983.pdf)
