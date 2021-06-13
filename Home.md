@@ -4,7 +4,7 @@ PNU, as in [PNU is Not Unix](http://www.catb.org/jargon/html/R/recursive-acronym
 It's meant to be pronounced "Pneu" (tyre in French), a "pun" which seems appropriate as it's clearly another reinvention of the [wheel](http://www.catb.org/jargon/html/W/wheel.html), longtime after the [GNU project](https://www.gnu.org/gnu/thegnuproject.en.html) :-)!
 
 ## Documentation
-0. [Dungeon Master's Guide](https://github.com/HubTou/PNU/wiki/Dungeon-Master's-Guide) (TODO) - the guidelines for organization
+0. [Dungeon Master's Guide](https://github.com/HubTou/PNU/wiki/Dungeon-Master's-Guide) - the guidelines for organization
 1. [The Player's Handbook](https://github.com/HubTou/PNU/wiki/The-Player's-Handbook) - the guidelines for contribution
 2. [The Monster Manual](https://github.com/HubTou/PNU/wiki/The-Monster-Manual) - the master / target list of commands
 3. [The Monster Manual II](https://github.com/HubTou/PNU/wiki/The-Monster-Manual-II) - additional commands from FreeBSD
