@@ -16,4 +16,4 @@ Well there's not that much to do, but here are some things you can do as an orga
 
 You are welcome, of course, to add other ideas :-)
 
-If you are a computer science teacher, especially for high school students with discovery courses in computer science, feel free to contact us or [discuss](https://github.com/HubTou/PNU/discussions) possible things to do together.
+If you are a computer science teacher, especially for high school students with discovery courses in computer science, feel free to contact us or [discuss](https://github.com/HubTou/PNU/discussions) possible things to do together. The [b2bt](https://github.com/HubTou/b2bt) command might prove useful to guide your students to a successful command-line-tool reimplementation.
