@@ -5,6 +5,17 @@ If you are in just for fun, the first 3 steps below will be enough for the time 
 
 However, if you intend to take the full learning curve and eventually publish your work or submit it to the project, please keep on reading.
 
+  * [Selection](#selection)
+  * [Coding](#coding)
+  * [Tests](#tests)
+  * [Documentation](#documentation)
+  * [Installation](#installation)
+  * [Source code publication](#source-code-publication)
+  * [Package publication](#package-publication)
+  * [Maintenance](#maintenance)
+  * [Referencing](#referencing)
+  * [Commands flavours](#commands-flavours)
+
 ## Selection
 * The first step is to decide on a Unix command to reimplement in Python 3.x.
 * You can use our [suggested list](https://github.com/HubTou/PNU#suggested-tasks-and-progression) in the front page, pick one from our [Monster Manual](https://github.com/HubTou/PNU/wiki/The-Monster-Manual), or just go for any other one (even [from other operating systems](https://github.com/HubTou/PNU/wiki/Manual-of-the-Planes)!) that fits your whims and fancies.
