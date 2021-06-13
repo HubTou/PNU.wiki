@@ -11,7 +11,7 @@ It's meant to be pronounced "Pneu" (tyre in French), a "pun" which seems appropr
 4. [Fiend Folio](https://github.com/HubTou/PNU/wiki/Fiend-Folio) - additional interesting commands
 5. [Forgotten Realms](https://github.com/HubTou/PNU/wiki/Forgotten-Realms) - deprecated commands to be resurrected
 6. [Manual of the Planes](https://github.com/HubTou/PNU/wiki/Manual-of-the-Planes) - commands from non Unix operating systems
-7. Dungeoneer's Survival Guide (TODO) - security advisories
+7. [Dungeoneer's Survival Guide](https://github.com/HubTou/PNU/wiki/Dungeoneer's-Survival-Guide) - security advisories
 8. [Wilderness Survival Guide](https://github.com/HubTou/PNU/wiki/Wilderness-Survival-Guide) - Unix commands on Windows systems
 9. Unearthed Arcana (TODO) - some reference web sites & books
 10. Deities & Demigods (TODO) - hall of fame of the people behind the tools
