@@ -53,12 +53,13 @@ There are 3 kind of tests that you should do:
 ## Package publication
 * Eventually, consider [making a pip package](https://packaging.python.org/tutorials/packaging-projects/) for your entry, so that it can be automatically installed on any Operating System supporting Python.
 * To publish your package, you'll need to create an account on [PyPi](https://pypi.org/account/register/) and [TestPyPi](https://test.pypi.org/account/register/).
+* We provide a [template](https://github.com/HubTou/PNU/tree/main/_template) with all the files required to make your own package. You can download a compressed archive file with everything inside in the assets of the [releases](https://github.com/HubTou/PNU/releases) section.
 
 ## Maintenance
 * Check the [issues](https://guides.github.com/features/issues/) section of your GitHub repository for bug reports, documentation suggestions, new feature requests. and questions.
 * If needed, correct things and make new releases.
 
 ## Referencing
-* The PNU project itself won't include any code, beyond what we use for tutorials.
-* Instead we'll provide an "empty" Python package with dependencies on the best tools identified through the [pnu-project](https://github.com/topics/pnu-project) GitHub topic or [pnu-project](https://pypi.org/search/?q=pnu-project) PyPi keyword.
+* The PNU project itself doesn't include any code, beyond what we use for tutorials.
+* Instead we provide an "empty" Python package with dependencies on the best tools identified through the [pnu-project](https://github.com/topics/pnu-project) GitHub topic or [pnu-project](https://pypi.org/search/?q=pnu-project) PyPi keyword.
 * If there are multiple implementations to choose from for a peculiar utility, the one that will be referenced will be the first, most complete one. On your marks, get set, go!
