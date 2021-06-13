@@ -28,11 +28,11 @@ There are 3 kind of tests that you should do:
   * IT security is the concern of everyone. And it starts with the conception and the coding of your software (well even before with hardware or your compiler and interpreters, but [that's another story](https://dl.acm.org/doi/epdf/10.1145/358198.358210)).
   * You can check your code security with the [bandit package](https://pypi.org/project/bandit/) utility.
 * **Back to back testing**:
-  * You can provide a script for testing your new command against the installed one.
-  * *We'll soon provide a dedicated tool to ease making sure that the two commands are performing exactly the same.*
+  * You can provide a [script](https://github.com/HubTou/b2bt/blob/main/README.5.md) for testing your new command against the installed one, if we don't already have one [available](https://github.com/HubTou/PNU/tree/main/tests).
+  * We provide a dedicated [tool](https://github.com/HubTou/b2bt) to ease making sure that the two commands are performing exactly the same.
 * **Portability testing**:
   * You should also test execution under Windows for the portability goal.
-  * *The same tool will allow you to compare Windows results with those of your Unix machine.*
+  * The same [tool](https://github.com/HubTou/b2bt) allows you to compare Windows results with those of your Unix machine.
 
 ## Documentation
 * The traditional Unix way for documenting things is to write a [man](https://www.freebsd.org/cgi/man.cgi?query=man)ual page (in the newer [mdoc](https://www.freebsd.org/cgi/man.cgi?query=mdoc&sektion=7) or classical [man](https://www.freebsd.org/cgi/man.cgi?query=man&sektion=7) languages).
