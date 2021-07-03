@@ -4,9 +4,7 @@ This place is dedicated to documenting security issues in The PNU Project.
 Each command is scanned with the [bandit](https://pypi.org/project/bandit/) tool. 
 
 ## Unmitigated issues
-Command|Issue|Severity|Status
----|---|---|---
-[b2bt(1)](https://github.com/HubTou/b2bt)|[[B318:blacklist]](https://bandit.readthedocs.io/en/latest/blacklists/blacklist_calls.html#b313-b320-xml-bad-minidom) Using xml.dom.minidom.parse to parse untrusted XML data is known to be vulnerable to XML attacks. Replace xml.dom.minidom.parse with its defusedxml equivalent function or make sure defusedxml.defuse_stdlib() is called|:red_circle: Medium|:construction: Pending
+None
 
 ## All issues (detailed)
 
@@ -23,9 +21,7 @@ Command|Issue|Severity|Status
 Issue|Severity|Status
 ---|---|---
 [[B404:blacklist]](https://bandit.readthedocs.io/en/latest/blacklists/blacklist_imports.html#b404-import-subprocess) Consider possible security implications associated with subprocess module|:large_orange_diamond: Low|:heavy_check_mark: OK
-[[B408:blacklist]](https://bandit.readthedocs.io/en/latest/blacklists/blacklist_imports.html#b408-import-xml-minidom) Using xml.dom.minidom to parse untrusted XML data is known to be vulnerable to XML attacks. Replace xml.dom.minidom with the equivalent defusedxml package, or make sure defusedxml.defuse_stdlib() is called|:large_orange_diamond: Low|:construction: Pending
 [[B303:blacklist]](https://bandit.readthedocs.io/en/latest/blacklists/blacklist_calls.html#b303-md5) Use of insecure MD2, MD4, MD5, or SHA1 hash function|:small_orange_diamond: Medium|:heavy_check_mark: OK
 [[B607:start_process_with_partial_path]](https://bandit.readthedocs.io/en/latest/plugins/b607_start_process_with_partial_path.html) Starting a process with a partial executable path|:small_orange_diamond: Low|:white_check_mark: Mitigated 
 [[B603:subprocess_without_shell_equals_true]](https://bandit.readthedocs.io/en/latest/plugins/b603_subprocess_without_shell_equals_true.html) subprocess call - check for execution of untrusted input|:small_orange_diamond: Low|:heavy_check_mark: OK
 [[B602:subprocess_popen_with_shell_equals_true]](https://bandit.readthedocs.io/en/latest/plugins/b602_subprocess_popen_with_shell_equals_true.html) subprocess call with shell=True identified, security issue|:red_circle: High|:white_check_mark: Mitigated
-[[B318:blacklist]](https://bandit.readthedocs.io/en/latest/blacklists/blacklist_calls.html#b313-b320-xml-bad-minidom) Using xml.dom.minidom.parse to parse untrusted XML data is known to be vulnerable to XML attacks. Replace xml.dom.minidom.parse with its defusedxml equivalent function or make sure defusedxml.defuse_stdlib() is called|:red_circle: Medium|:construction: Pending
