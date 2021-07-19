@@ -46,9 +46,10 @@ There are 3 kind of tests that you should do:
   * The same [b2bt](https://github.com/HubTou/b2bt) tool allows you to compare Windows results with those of your Unix machine.
 
 ## Documentation
-* The traditional Unix way for documenting things is to write a [man](https://www.freebsd.org/cgi/man.cgi?query=man)ual page (in the newer [mdoc](https://www.freebsd.org/cgi/man.cgi?query=mdoc&sektion=7) or classical [man](https://www.freebsd.org/cgi/man.cgi?query=man&sektion=7) languages).
+* The traditional Unix way for documenting things is to write a [man](https://www.freebsd.org/cgi/man.cgi?query=man)ual page (in the newer and preferred [mdoc](https://www.freebsd.org/cgi/man.cgi?query=mdoc&sektion=7) or historical [man](https://www.freebsd.org/cgi/man.cgi?query=man&sektion=7) languages).
 * If you intend to publish your code on GitHub, also write a README.md file (in the [GitHub flavour](https://guides.github.com/features/mastering-markdown/) of the [Markdown](https://en.wikipedia.org/wiki/Markdown) language).
 * Though probably unneeded when it comes to documenting small Unix commands, if you feel like you could write a novel, consider using the [Read the Docs](https://readthedocs.org/) platform and the [Sphinx](https://www.sphinx-doc.org/) generation tool (which can even generate manual pages). Here's a [link to get you started](https://docs.readthedocs.io/en/stable/intro/getting-started-with-sphinx.html) if it's the path you choose.
+* Nonetheless, [comparing different solutions for Unix Manuals](https://www.usenix.org/publications/login/october-2009-volume-34-number-5/fixing-standard-language-unix-manuals) shows that **mdoc is the way to go**. Check the following [page](https://mandoc.bsd.lv/mdoc/) for an introduction, a style guide, reference manuals and details about the mdoc language. 
 * We provide mdoc man page and GitHub README.md skeletons in our project [template](https://github.com/HubTou/PNU/tree/main/_template) to help get you started.
 
 ## Installation
