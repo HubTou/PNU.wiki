@@ -83,4 +83,4 @@ A partir de la V8 d'Unix en février 1985, apparaît une [page de manuel](https:
 * *acro[nym]*: 17000 AT&T acronyms (/usr1/dict/acro)
 
 Outre le fait que tous ces dictionnaires ne soient pas de simples listes de mots et que les dictionnaires webster, oxford, web7 et etymology soient copyrightés et ne devraient pas être copiés sans autorisation, la page indique notamment que le fichier */usr/dict/words* n'a pas partout le même contenu :
-> /usr/dict/words      spell or web7, depending on machine
+> /usr/dict/words - spell or web7, depending on machine
