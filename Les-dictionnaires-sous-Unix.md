@@ -146,7 +146,7 @@ avec ispell](cahiers.gutenberg.eu.org/cg-bin/article/CG_1998___28-29_252_0.pdf).
 Le site n'est aujourd'hui accessible que par son [archive Wayback Machine](https://web.archive.org/web/20000520082704/http://www.unil.ch:80/ling/cp/frgut.html#telecharge), mais une [liste de 336.531 mots du français](https://chrplr.github.io/openlexicon/datasets-info/Liste-de-mots-francais-Gutenberg/liste.de.mots.francais.frgut.txt) en a été extraite en février 1999 et reste accessible sur le [page openlexicon](https://chrplr.github.io/openlexicon/datasets-info/Liste-de-mots-francais-Gutenberg/README-liste-francais-Gutenberg.html) de [Christophe Pallier](http://www.pallier.org/liste-de-mots-francais.html). La [documentation de référence](https://chrplr.github.io/openlexicon/datasets-info/Liste-de-mots-francais-Gutenberg/Francais-Gutenberg-reference.pdf) est également accessible.
 
 ## GNU Aspell French Word List
-Ce dictionnaire, dont la dernière version date de 2002, a initialement été préparé par [Rémi Vanicat](http://aspellfr.free.fr/aspell/) du [Laboratoire Bordelais de Recherche en Informatique](https://www.labri.fr/) (LaBRI), a été prévu pour être utilisé avec [GNU aspell](https://en.wikipedia.org/wiki/GNU_Aspell), l'un des successeurs de *ispell*.
+Ce dictionnaire, dont la dernière version date de 2002, a initialement été préparé par [Rémi Vanicat](http://aspellfr.free.fr/aspell/) du [Laboratoire Bordelais de Recherche en Informatique](https://www.labri.fr/) (LaBRI). Il a été prévu pour être utilisé avec [GNU aspell](https://en.wikipedia.org/wiki/GNU_Aspell), l'un des successeurs de *ispell*.
  
 Sa liste de mots est un mélange des dictionnaires de l'IREQ et de l'UNIL/Association GUTenberg mentionnés ci-dessus.
 
