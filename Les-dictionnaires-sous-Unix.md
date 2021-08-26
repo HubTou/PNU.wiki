@@ -93,7 +93,7 @@ Certaines commandes manipulaient des dictionnaires personnels ou spécialisés, 
 # Les dictionnaires Français pour Unix
 
 ## Le Dico
-Le plus ancien dont j'aie connaissance est [Le Dico](https://manpages.debian.org/unstable/le-dico-de-rene-cougnenc/dico.1.fr.html) de [René Cougnenc](https://fr.wikipedia.org/wiki/Ren%C3%A9_Cougnenc), apparu en 1992 sous forme de logiciel pour Linux, puis pour MS-DOS, ensuite porté sous Windows par un tiers.
+Le plus ancien dont j'aie connaissance est [Le Dico](https://manpages.debian.org/unstable/le-dico-de-rene-cougnenc/dico.1.fr.html) de [René Cougnenc](https://fr.wikipedia.org/wiki/Ren%C3%A9_Cougnenc), apparu en 1992 sous forme de logiciel pour Linux, puis pour MS-DOS, ensuite porté sous Windows par [Serge Delbono](http://leserged.online.fr/down.php).
 
 Il est toujours diffusé aujourd'hui, par exemple [sous Linux Debian](http://snapshot.debian.org/package/le-dico-de-rene-cougnenc/).
 
@@ -143,10 +143,7 @@ Un fichier spécial décrit les règles de modification des racines qui permette
 Produit en Suisse en 1998 par Christophe Pythoud de la section de Linguistique de l'Université de Lausanne, avec le soutien de l'[association Gutenberg](https://www.gutenberg.eu.org/), ce dictionnaire français est lui aussi prévu pour être utilisé avec [ispell](https://en.wikipedia.org/wiki/Ispell). Il succède directement au dictionnaire IREQ-Francais dont il entend [corriger les inconvénients liés à son utilisation
 avec ispell](cahiers.gutenberg.eu.org/cg-bin/article/CG_1998___28-29_252_0.pdf).
 
-Le site n'est aujourd'hui accessible que par son [archive Wayback Machine](https://web.archive.org/web/20000520082704/http://www.unil.ch:80/ling/cp/frgut.html#telecharge), mais une {liste de 336.531 mots du français](https://chrplr.github.io/openlexicon/datasets-info/Liste-de-mots-francais-Gutenberg/liste.de.mots.francais.frgut.txt) en a été extraite en février 1999 et reste accessible sur le [page openlexicon](https://chrplr.github.io/openlexicon/datasets-info/Liste-de-mots-francais-Gutenberg/README-liste-francais-Gutenberg.html) de [Christophe Pallier](http://www.pallier.org/liste-de-mots-francais.html). La [documentation de référence](https://chrplr.github.io/openlexicon/datasets-info/Liste-de-mots-francais-Gutenberg/Francais-Gutenberg-reference.pdf) est également accessible.
-
-Le fichier liste.de.mots.francais.frgut.txtliste-frgtu.txt contient une liste de 336531 mots du français.
-
+Le site n'est aujourd'hui accessible que par son [archive Wayback Machine](https://web.archive.org/web/20000520082704/http://www.unil.ch:80/ling/cp/frgut.html#telecharge), mais une [liste de 336.531 mots du français](https://chrplr.github.io/openlexicon/datasets-info/Liste-de-mots-francais-Gutenberg/liste.de.mots.francais.frgut.txt) en a été extraite en février 1999 et reste accessible sur le [page openlexicon](https://chrplr.github.io/openlexicon/datasets-info/Liste-de-mots-francais-Gutenberg/README-liste-francais-Gutenberg.html) de [Christophe Pallier](http://www.pallier.org/liste-de-mots-francais.html). La [documentation de référence](https://chrplr.github.io/openlexicon/datasets-info/Liste-de-mots-francais-Gutenberg/Francais-Gutenberg-reference.pdf) est également accessible.
 
 # Les autres dictionnaires francophones
 On trouve plusieurs dictionnaires francophones téléchargeables sur le Web pour utilisation hors ligne, mais la plupart sont relativement peu accessibles et rarement directement utilisables sous Unix.
