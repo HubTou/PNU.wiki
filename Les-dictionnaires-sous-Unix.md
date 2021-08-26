@@ -12,7 +12,9 @@ Le fichier a ensuite été augmenté à 24.473 mots anglais (incluant des noms p
 ## spell(1)
 La commande [spell](https://en.wikipedia.org/w/index.php?title=Spell_(Unix)), servant à "rechercher des erreurs orthographiques", a été diffusée avec la V6 d'Unix en mai 1975.
 
-Elle référencait aussi bien */usr/lib/w2006*, qu'un nouveau */usr/dict/words* dont la [page de manuel](https://minnie.tuhs.org/cgi-bin/utree.pl?file=V6/usr/man/man1/spell.1) indiquait toutefois : 
+Elle référencait aussi bien */usr/lib/w2006*, qu'un nouveau */usr/dict/words*.
+
+Sans que l'on sache s'il s'agissait de l'un ou de l'autre de ces dictionnaires, la [page de manuel](https://minnie.tuhs.org/cgi-bin/utree.pl?file=V6/usr/man/man1/spell.1) indiquait : 
 > The dictionary cannot be distributed because of copyright limitations.
 
 Comme l'indique le document [A Research UNIX Reader: Annotated Excerpts from the Programmer’s Manual, 1971-1986](http://www.cs.dartmouth.edu/~doug/reader.pdf) de [Douglas McIlroy](https://en.wikipedia.org/wiki/Douglas_McIlroy):
@@ -30,3 +32,5 @@ Un autre document de Doug McIlroy, [Development of a Spelling List](https://www.
 
 Il montre notamment que le souci de l'époque n'était pas d'avoir un dictionnaire exhaustif, mais plutôt d'avoir un dictionnaire performant aussi léger que possible, compte-tenu de la puissance et des capacités de stockage de l'époque.
 
+La première version accessible du fichier */usr/dict/words* est [celle de la V7](https://minnie.tuhs.org/cgi-bin/utree.pl?file=V7/usr/dict/words).
+Ce dictionnaire (daté du 20 janvier 1979) compte 24.001 mots anglais (incluant des noms propres), et semble avoir été fusionné avec */usr/lib/w2006* dans les systèmes BSD de l'époque. La dernière version accessible est [celle de la V8](https://minnie.tuhs.org/cgi-bin/utree.pl?file=V8/usr/dict/words). Ce dictionnaire (daté du 12 avril 1985) compte 72.276 mots anglais
