@@ -130,4 +130,11 @@ Je ne résiste pas au plaisir de reproduire le début de son fichier README.TXT,
   sait pas trop orthographier.
 ```
 
-# Les autres dictionnaires francophones
+# Les autres dictionnaires francophones (hors-ligne)
+On trouve plusieurs dictionnaires francophones téléchargeables sur le Web, mais la plupart sont relativement peu accessibles et rarement directement utilisables sous Unix.
+
+Voici une liste commentée de ceux que j'ai pu identifier:
+
+Editeur|Nom|Contenu
+---|---|---
+[Freelang](https://www.freelang.com/infos.php)|[Liste de mots français](https://www.freelang.com/dictionnaire/dic-francais.php)|22.739 mots (dont noms propres, prénoms, lieux).<br>[Téléchargement](https://www.freelang.com/download/misc/liste_francais.zip)
