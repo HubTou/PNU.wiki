@@ -14,3 +14,16 @@ La commande [spell](https://en.wikipedia.org/w/index.php?title=Spell_(Unix)), se
 
 Elle référencait aussi bien */usr/lib/w2006*, qu'un nouveau */usr/dict/words* dont la [page de manuel](https://minnie.tuhs.org/cgi-bin/utree.pl?file=V6/usr/man/man1/spell.1) indiquait toutefois : 
 > The dictionary cannot be distributed because of copyright limitations.
+
+Comme l'indique le document [A Research UNIX Reader: Annotated Excerpts from the Programmer’s Manual, 1971-1986](http://www.cs.dartmouth.edu/~doug/reader.pdf) de [Douglas McIlroy](https://en.wikipedia.org/wiki/Douglas_McIlroy):
+> *Doug (M. Douglas) McIlroy* exercised the right of a department head to muscle in on the original
+> two-user PDP-7 system. Later he contributed an eclectic bag of utilities: tmg for compiler writing, speak
+> for reading text aloud, diff, and join. **He also collected dictionaries and made tools to use them: look (v7,
+> after a model by Ossanna), dict (v8), and spell (v7)**.
+
+> *Steve (Stephen C.) Johnson*’s yacc reduced Al (Alfred V.) Aho’s expertise in language theory to practice.
+> Upon that base Steve built the portable C compiler that was used to port the system itself and to evaluate
+> candidate instruction sets for unbuilt machines. **Johnson made the ﬁrst spell**, worked on computer algebra,
+> and devised languages for VLSI layout.
+
+Un autre document de Doug McIlroy, [Development of a Spelling List](https://www.cs.dartmouth.edu/~doug/spell.pdf), détaille la création de ces outils et des dictionnaires associés.
