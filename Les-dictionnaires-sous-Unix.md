@@ -89,3 +89,10 @@ Outre le fait que tous ces dictionnaires ne soient pas de simples listes de mots
 A partir de la version 8 d'Unix en février 1985 est distribué le [Writer's Workbench](https://en.wikipedia.org/wiki/Writer%27s_Workbench) (wwb), un ensemble de commandes destinées aux rédacteurs de documents (nombreux aux [Bell Labs](https://en.wikipedia.org/wiki/Bell_Labs)), permettant notamment des corrections grammaticales et stylistiques, au-delà des corrections orthographiques.
 
 Certaines commandes manipulaient des dictionnaires personnels ou spécialisés, dont pour l'anecdote, le [wwb/lib/wordlist](https://minnie.tuhs.org/cgi-bin/utree.pl?file=V8/usr/src/cmd/wwb/wordlist.d) de la commande [worduse](http://man.cat-v.org/unix_WWB/1/worduse) au format [strfile](https://github.com/HubTou/strfile/blob/main/README.md) utilisé par les [fortune](https://github.com/HubTou/fortune/blob/main/README.md) cookies :-)
+
+# Les dictionnaires Français pour Unix
+Le plus ancien dont j'aie connaissance est [Le Dico](https://manpages.debian.org/unstable/le-dico-de-rene-cougnenc/dico.1.fr.html) de [René Cougnenc](https://fr.wikipedia.org/wiki/Ren%C3%A9_Cougnenc), apparu en 1992 sous forme de logiciel pour MS-DOS, puis pour Linux (où c'est à la fois un fichier et une commande dico(1)).
+
+Il est toujours diffusé aujourd'hui, par exemple [sous Linux Debian](http://snapshot.debian.org/package/le-dico-de-rene-cougnenc/).
+
+# Les autres dictionnaires
