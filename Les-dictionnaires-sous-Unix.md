@@ -66,6 +66,21 @@ Les versions modernes de FreeBSD sont aujourd'hui distribuées avec [ce fichier]
 Il s'agit donc du [Webster's New International Dictionary (second edition, 1934)](https://en.wikipedia.org/wiki/Webster%27s_Dictionary#Webster's_New_International_Dictionary_(second_edition,_1934)).
 
 ## look(1)
-Autre commande apparue dans dans la V7 d'Unix en janvier 1979, la commande *look* évoquée par Doug McIlroy, servant à "chercher des lignes dans une liste triée".
+Autre commande apparue dans la V7 d'Unix en janvier 1979, la commande *look* évoquée par Doug McIlroy, servant à "chercher des lignes dans une liste triée".
 
 Comme l'indique sa [page de manuel](https://minnie.tuhs.org/cgi-bin/utree.pl?file=V7/usr/man/man1/look.1), le fichier */usr/dict/words* était utilisé par défaut en l'absence de source spécifique.
+
+## dict(7)
+D'autres fichiers de dictionnaires étaient utilisés par la commande *look*.
+
+A partir de la V8 d'Unix en février 1985, apparaît une [page de manuel](https://minnie.tuhs.org/cgi-bin/utree.pl?file=V8/usr/man/man7/dict.7) référencant les dictionnaires suivants :
+* *webster*: Merriam-Webster Collegiate Dictionary, Seventh Edition, full text (/usr1/dict/w7full/*)
+* *web7*: same, words only (/usr/dict/words)
+* *etym\[ology\]*: inverted index to `webster' by root words (/usr1/dict/w7etym)
+* *web2*: Merriam-Webster New International Dictionary, Second  Edition, unabridged, words only (/usr1/dict/web2)
+* *oxford*: The Oxford Advanced Learner's Dictionary of Contemporary English, full text (/usr1/dict/oaldce/*)
+* *spell*: word list of spell(1) (/usr/dict/words)
+* *acro[nym]*: 17000 AT&T acronyms (/usr1/dict/acro)
+
+Outre le fait que tous ces dictionnaires ne soient pas de simples listes de mots et que les dictionnaires webster, oxford, web7 et etymology soient copyrightés et ne devraient pas être copiés sans autorisation, la page indique notamment que le fichier */usr/dict/words* n'a pas partout le même contenu :
+> /usr/dict/words      spell or web7, depending on machine
