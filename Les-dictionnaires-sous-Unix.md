@@ -130,6 +130,15 @@ Je ne résiste pas au plaisir de reproduire le début de son fichier README.TXT,
   sait pas trop orthographier.
 ```
 
+## IREQ-Francais
+Produit au Québec par Martin Boyer entre 1993 et 1996, ce dictionnaire français est directement prévu pour être utilisé avec [ispell](https://en.wikipedia.org/wiki/Ispell), l'un des successeurs de *spell*.
+
+Dans sa [version 1.4](http://ftp.lip6.fr/pub/ispell/francais/), il contient 24.419 mots simples et 23.199 mots "affixés", représentant un total de 221.376 mots ou variations de mots.
+
+Pour faciliter la correction du dictionnaire, les mots sont groupés selon leur type
+(noms communs et adjectifs, noms propres, verbes du premier groupe, verbes du deuxième groupe, etc.).
+Un fichier spécial décrit les règles de modification des racines qui permettent de créer plusieurs mots à partir de variations sur une même racine.
+
 # Les autres dictionnaires francophones
 On trouve plusieurs dictionnaires francophones téléchargeables sur le Web pour utilisation hors ligne, mais la plupart sont relativement peu accessibles et rarement directement utilisables sous Unix.
 
