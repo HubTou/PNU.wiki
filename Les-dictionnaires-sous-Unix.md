@@ -131,7 +131,7 @@ Je ne résiste pas au plaisir de reproduire le début de son fichier README.TXT,
 ```
 
 ## IREQ-Francais
-Produit au Québec par Martin Boyer entre 1993 et 1996, ce dictionnaire français est directement prévu pour être utilisé avec [ispell](https://en.wikipedia.org/wiki/Ispell), l'un des successeurs de *spell*.
+Produit au Québec par [Martin Boyer](https://www.linkedin.com/in/martinboyer/) entre 1993 et 1996, ce dictionnaire français est directement prévu pour être utilisé avec [ispell](https://en.wikipedia.org/wiki/Ispell), l'un des successeurs de *spell*.
 
 Dans sa [version 1.4](http://ftp.lip6.fr/pub/ispell/francais/), il contient 24.419 mots simples et 23.199 mots "affixés", représentant un total de 221.376 mots ou variations de mots.
 
