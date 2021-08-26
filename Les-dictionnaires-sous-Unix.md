@@ -93,8 +93,41 @@ Certaines commandes manipulaient des dictionnaires personnels ou spécialisés, 
 # Les dictionnaires Français pour Unix
 
 ## Le Dico
-Le plus ancien dont j'aie connaissance est [Le Dico](https://manpages.debian.org/unstable/le-dico-de-rene-cougnenc/dico.1.fr.html) de [René Cougnenc](https://fr.wikipedia.org/wiki/Ren%C3%A9_Cougnenc), apparu en 1992 sous forme de logiciel pour MS-DOS, puis pour Linux (où c'est à la fois un fichier et une commande dico(1)).
+Le plus ancien dont j'aie connaissance est [Le Dico](https://manpages.debian.org/unstable/le-dico-de-rene-cougnenc/dico.1.fr.html) de [René Cougnenc](https://fr.wikipedia.org/wiki/Ren%C3%A9_Cougnenc), apparu en 1992 sous forme de logiciel pour Linux, puis pour MS-DOS, ensuite porté sous Windows par un tiers.
 
 Il est toujours diffusé aujourd'hui, par exemple [sous Linux Debian](http://snapshot.debian.org/package/le-dico-de-rene-cougnenc/).
+
+La [version 1.4](http://snapshot.debian.org/package/le-dico-de-rene-cougnenc/1.4-1/) comporte 94.836 mots, plus 39.072 communes de France.
+
+Je ne résiste pas au plaisir de reproduire le début de son fichier README.TXT, qui fleure bon la grande époque des [BBS](https://en.wikipedia.org/wiki/Bulletin_board_system) :
+```
+   +--------------------------------------------------------------+
+   |                                                              |
+   |    LL       EEEEEEE        DDDDDD   IIII   CCCCC    OOOOO    |
+   |    LL       EE             DD   DD   II   CC   CC  OO   OO   |
+   |    LL       EEEE           DD   DD   II   CC       OO   OO   |
+   |    LL       EE             DD   DD   II   CC       OO   OO   |
+   |    LL       EE             DD   DD   II   CC   CC  OO   OO   |
+   |    LLLLLLL  EEEEEEE        DDDDDD   IIII   CCCCC    OOOOO    |
+   |                                                              |
+   +--------------------------------------------------------------+
+
+                "Le Dico" est une premiere Francaise !
+
+  Plus   de  100.000  elements  comportant  noms  communs,  verbes,
+  adjectifs, conjugaisons et  pluriels  complexes,  ainsi  que  les
+  principaux CODES POSTAUX, FRANCAIS, soigneusement elabores par un
+  collectif d'utilisateurs de  BBS  Francais,  et  mis  en  DOMAINE
+  PUBLIC  au format ASCII ACCENTUE dans la mesure du possible, avec
+  soit le jeu IBM pour MS/DOS, soit le  jeu  ISO  8859-1  pour  les
+  autres systemes.
+
+  Tout  le  monde  en  parlait, tout  le  monde  cherchait  quelque
+  chose de ce genre, eh bien  nous l'avons fait.
+
+  Le Dico c'est aussi une petite commande  simple  permettant  sous
+  MS-DOS  ou  Unix  de trouver en un clin d'oeil un mot que l'on ne
+  sait pas trop orthographier.
+```
 
 # Les autres dictionnaires francophones
