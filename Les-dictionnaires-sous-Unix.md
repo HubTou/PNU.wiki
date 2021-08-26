@@ -84,3 +84,8 @@ A partir de la V8 d'Unix en février 1985, apparaît une [page de manuel](https:
 
 Outre le fait que tous ces dictionnaires ne soient pas de simples listes de mots et que les dictionnaires webster, oxford, web7 et etymology soient copyrightés et ne devraient pas être copiés sans autorisation, la page indique notamment que le fichier */usr/dict/words* n'a pas partout le même contenu :
 > /usr/dict/words - spell or web7, depending on machine
+
+## wwb(w)
+A partir de la version 8 d'Unix en février 1985 est distribué le [Writer's Workbench](https://en.wikipedia.org/wiki/Writer%27s_Workbench) (wwb), un ensemble de commandes destinées aux rédacteurs de documents (nombreux aux [Bell Labs](https://en.wikipedia.org/wiki/Bell_Labs)), permettant notamment des corrections grammaticales et stylistiques, au-delà des corrections orthographiques.
+
+Certaines commandes manipulaient des dictionnaires personnels ou spécialisés, dont pour l'anecdote, le [wwb/lib/wordlist](https://minnie.tuhs.org/cgi-bin/utree.pl?file=V8/usr/src/cmd/wwb/wordlist.d) de la commande [worduse](http://man.cat-v.org/unix_WWB/1/worduse) au format [strfile](https://github.com/HubTou/strfile/blob/main/README.md) utilisé par les [fortune](https://github.com/HubTou/fortune/blob/main/README.md) cookies :-)
