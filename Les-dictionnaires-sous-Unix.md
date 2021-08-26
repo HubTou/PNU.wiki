@@ -33,4 +33,34 @@ Un autre document de Doug McIlroy, [Development of a Spelling List](https://www.
 Il montre notamment que le souci de l'époque n'était pas d'avoir un dictionnaire exhaustif, mais plutôt d'avoir un dictionnaire performant aussi léger que possible, compte-tenu de la puissance et des capacités de stockage de l'époque.
 
 La première version accessible du fichier */usr/dict/words* est [celle de la V7](https://minnie.tuhs.org/cgi-bin/utree.pl?file=V7/usr/dict/words).
-Ce dictionnaire (daté du 20 janvier 1979) compte 24.001 mots anglais (incluant des noms propres), et semble avoir été fusionné avec */usr/lib/w2006* dans les systèmes BSD de l'époque. La dernière version accessible est [celle de la V8](https://minnie.tuhs.org/cgi-bin/utree.pl?file=V8/usr/dict/words). Ce dictionnaire (daté du 12 avril 1985) compte 72.276 mots anglais
+Ce dictionnaire (daté du 20 janvier 1979) compte 24.001 mots anglais (incluant des noms propres), et semble avoir été fusionné avec */usr/lib/w2006* dans les systèmes BSD de l'époque. La dernière version accessible est [celle de la V8](https://minnie.tuhs.org/cgi-bin/utree.pl?file=V8/usr/dict/words). Ce dictionnaire (daté du 12 avril 1985) compte 72.276 mots anglais.
+
+## hangman, words(6)
+Autre commande "majeure" apparue dans la V7 d'Unix en janvier 1979, le bon vieux [jeu du pendu](https://en.wikipedia.org/wiki/Hangman_(game)) !
+
+Bien qu'anecdotique, sa [page de manuel](https://minnie.tuhs.org/cgi-bin/utree.pl?file=V7/usr/man/man6/words.6) et son [code source](https://minnie.tuhs.org/cgi-bin/utree.pl?file=V7/usr/src/games/hangman.c) nous apprennent toutefois que l'e(xtended)dict(ionary) dont il était question ci-dessus était localisé dans */crp/dict/web2*:
+```
+WORDS(6)                         Games Manual                         WORDS(6)
+NAME
+       hangman, words - word games
+SYNOPSIS
+       /usr/games/hangman [ dict ]
+       /usr/games/words
+DESCRIPTION
+       The optional argument names an alternate word list.  The  special  name
+       `-a' gets a particular very large word list.
+FILES
+       /usr/dict/words     the regular word list
+       /crp/dict/web2      the -a word list
+BUGS
+       UNIX software is distributed without the -a word list.
+```
+
+Les versions modernes de FreeBSD sont aujourd'hui distribuées avec [ce fichier](https://github.com/freebsd/freebsd-src/tree/main/share/dict), le copyright ayant expiré:
+> Welcome to web2 (Webster's Second International) all 234,936 words worth.
+
+> The 1934 copyright has lapsed, according to the supplier.  The
+> supplemental 'web2a' list contains hyphenated terms as well as assorted
+> noun and adverbial phrases.  The wordlist makes a dandy 'grep' victim.
+
+Il s'agit donc du [Webster's New International Dictionary (second edition, 1934)](https://en.wikipedia.org/wiki/Webster%27s_Dictionary#Webster's_New_International_Dictionary_(second_edition,_1934)).
