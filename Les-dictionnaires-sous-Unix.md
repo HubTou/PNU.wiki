@@ -27,3 +27,6 @@ Comme l'indique le document [A Research UNIX Reader: Annotated Excerpts from the
 > and devised languages for VLSI layout.
 
 Un autre document de Doug McIlroy, [Development of a Spelling List](https://www.cs.dartmouth.edu/~doug/spell.pdf), détaille la création de ces outils et des dictionnaires associés.
+
+Il montre notamment que le souci de l'époque n'était pas d'avoir un dictionnaire exhaustif, mais plutôt d'avoir un dictionnaire performant aussi léger que possible, compte-tenu de la puissance et des capacités de stockage de l'époque.
+
