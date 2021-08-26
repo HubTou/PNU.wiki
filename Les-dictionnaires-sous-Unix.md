@@ -1,6 +1,6 @@
 # Les origines
 ## typo(1)
-La première commande Unix utilisant un dictionnaire semble être la commande typo, servant à "rechercher de possibles erreurs typographiques", qui est apparue avec la version 3 d'Unix en février 1973.
+La première commande Unix utilisant un dictionnaire semble être la commande *typo*, servant à "rechercher de possibles erreurs typographiques", qui est apparue avec la version 3 d'Unix en février 1973.
 
 Sa [page de manuel](https://minnie.tuhs.org/cgi-bin/utree.pl?file=V3/man/man1/typo.1) référence un dictionnaire nommé */etc/w2006*, ensuite déplacé dans */usr/lib/w2006* à partir de la V4.
 
@@ -36,7 +36,7 @@ La première version accessible du fichier */usr/dict/words* est [celle de la V7
 Ce dictionnaire (daté du 20 janvier 1979) compte 24.001 mots anglais (incluant des noms propres), et semble avoir été fusionné avec */usr/lib/w2006* dans les systèmes BSD de l'époque. La dernière version accessible est [celle de la V8](https://minnie.tuhs.org/cgi-bin/utree.pl?file=V8/usr/dict/words). Ce dictionnaire (daté du 12 avril 1985) compte 72.276 mots anglais.
 
 ## hangman, words(6)
-Autre commande "majeure" apparue dans la V7 d'Unix en janvier 1979, le bon vieux [jeu du pendu](https://en.wikipedia.org/wiki/Hangman_(game)) !
+Commande "majeure" apparue dans la V7 d'Unix en janvier 1979, le bon vieux [jeu du pendu](https://en.wikipedia.org/wiki/Hangman_(game)) !
 
 Bien qu'anecdotique, sa [page de manuel](https://minnie.tuhs.org/cgi-bin/utree.pl?file=V7/usr/man/man6/words.6) et son [code source](https://minnie.tuhs.org/cgi-bin/utree.pl?file=V7/usr/src/games/hangman.c) nous apprennent toutefois que l'e(xtended)dict(ionary) dont il était question ci-dessus était localisé dans */crp/dict/web2*:
 ```
@@ -64,3 +64,8 @@ Les versions modernes de FreeBSD sont aujourd'hui distribuées avec [ce fichier]
 > noun and adverbial phrases.  The wordlist makes a dandy 'grep' victim.
 
 Il s'agit donc du [Webster's New International Dictionary (second edition, 1934)](https://en.wikipedia.org/wiki/Webster%27s_Dictionary#Webster's_New_International_Dictionary_(second_edition,_1934)).
+
+## look(1)
+Autre commande apparue dans dans la V7 d'Unix en janvier 1979, la commande *look* évoquée par Doug McIlroy, servant à "chercher des lignes dans une liste triée".
+
+Comme l'indique sa [page de manuel](https://minnie.tuhs.org/cgi-bin/utree.pl?file=V7/usr/man/man1/look.1), le fichier */usr/dict/words* était utilisé par défaut en l'absence de source spécifique.
