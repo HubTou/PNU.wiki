@@ -32,6 +32,17 @@ Un autre document de Doug McIlroy, [Development of a Spelling List](https://www.
 
 Il montre notamment que le souci de l'époque n'était pas d'avoir un dictionnaire exhaustif, mais plutôt d'avoir un dictionnaire performant aussi léger que possible, compte-tenu de la puissance et des capacités de stockage de l'époque.
 
+Dans [Unix: A History and a Memoir](https://www.cs.princeton.edu/~bwk/memoir.html), [Brian Kernighan](https://en.wikipedia.org/wiki/Brian_Kernighan) indique à propos de Doug McIlroy :
+> His version of *spell* made effective use of a dictionary and heuristics for identifying parts of speech
+> to find potential spelling mistakes, using only meager resources.
+
+... et des utilitaires de préparation documentaire, dont le langage C :
+
+> It's hard to remember today, perhaps, that efficiency in both time and space were crucial
+> when machine capacities were expressed in kilobytes, not gigabytes. Every byte counted,
+> and so at some level did every instruction, so a language that economized on both was not just nice,
+> but a practical necessity.
+
 La première version accessible du fichier */usr/dict/words* est [celle de la V7](https://minnie.tuhs.org/cgi-bin/utree.pl?file=V7/usr/dict/words).
 Ce dictionnaire (daté du 20 janvier 1979) compte 24.001 mots anglais (incluant des noms propres), et semble avoir été fusionné avec */usr/lib/w2006* dans les systèmes BSD de l'époque. La dernière version accessible est [celle de la V8](https://minnie.tuhs.org/cgi-bin/utree.pl?file=V8/usr/dict/words). Ce dictionnaire (daté du 12 avril 1985) compte 72.276 mots anglais.
 
@@ -131,7 +142,7 @@ Je ne résiste pas au plaisir de reproduire le début de son fichier README.TXT,
 ```
 
 ## IREQ-Francais
-Produit au Canada entre 1993 et 1996 par [Martin Boyer](https://www.linkedin.com/in/martinboyer/), chercheur à l'[Institut de Recherche d'Hydro Québec](https://www.hydroquebec.com/innovation/fr/) (IREQ), ce dictionnaire français est directement prévu pour être utilisé avec [ispell](https://en.wikipedia.org/wiki/Ispell), l'un des successeurs de *spell*.
+Produit au Canada entre 1993 et 1996 par [Martin Boyer](https://www.linkedin.com/in/martinboyer/), alors chercheur à l'[Institut de Recherche d'Hydro Québec](https://www.hydroquebec.com/innovation/fr/) (IREQ), ce dictionnaire français est directement prévu pour être utilisé avec [ispell](https://en.wikipedia.org/wiki/Ispell), l'un des successeurs de *spell*.
 
 Dans sa [version 1.4](http://ftp.lip6.fr/pub/ispell/francais/), il contient 24.419 mots simples et 23.199 mots "affixés", représentant un total de 221.376 mots ou variations de mots.
 
@@ -140,7 +151,7 @@ Pour faciliter la correction du dictionnaire, les mots sont groupés selon leur 
 Un fichier spécial décrit les règles de modification des racines qui permettent de créer plusieurs mots à partir de variations sur une même racine.
 
 ## Francais-GUTenberg
-Produit en Suisse en 1998 par Christophe Pythoud, chercheur à la [section de Linguistique](https://www.unil.ch/sli/home.html) de l'[Université de Lausanne](https://www.unil.ch/index.html) (UNIL), avec le soutien de l'[association Gutenberg](https://www.gutenberg.eu.org/), ce dictionnaire français est lui aussi prévu pour être utilisé avec [ispell](https://en.wikipedia.org/wiki/Ispell). Il succède directement au dictionnaire IREQ-Francais dont il entend [corriger les inconvénients liés à son utilisation
+Produit en Suisse de 1998 à 1999 par Christophe Pythoud, qui travaillait à la [section de Linguistique](https://www.unil.ch/sli/home.html) de l'[Université de Lausanne](https://www.unil.ch/index.html) (UNIL), avec le soutien de l'[association Gutenberg](https://www.gutenberg.eu.org/), ce dictionnaire français est lui aussi prévu pour être utilisé avec [ispell](https://en.wikipedia.org/wiki/Ispell). Il succède directement au dictionnaire IREQ-Francais dont il entend [corriger les inconvénients liés à son utilisation
 avec ispell](cahiers.gutenberg.eu.org/cg-bin/article/CG_1998___28-29_252_0.pdf).
 
 Le site n'est aujourd'hui accessible que par son [archive Wayback Machine](https://web.archive.org/web/20000520082704/http://www.unil.ch:80/ling/cp/frgut.html#telecharge), mais une [liste de 336.531 mots du français](https://chrplr.github.io/openlexicon/datasets-info/Liste-de-mots-francais-Gutenberg/liste.de.mots.francais.frgut.txt) en a été extraite en février 1999 et reste accessible sur le [page openlexicon](https://chrplr.github.io/openlexicon/datasets-info/Liste-de-mots-francais-Gutenberg/README-liste-francais-Gutenberg.html) de [Christophe Pallier](http://www.pallier.org/liste-de-mots-francais.html). La [documentation de référence](https://chrplr.github.io/openlexicon/datasets-info/Liste-de-mots-francais-Gutenberg/Francais-Gutenberg-reference.pdf) est également accessible.
