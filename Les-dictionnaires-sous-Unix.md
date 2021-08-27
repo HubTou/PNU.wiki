@@ -118,9 +118,10 @@ Toujours dans l'excellent [Unix: A History and a Memoir](https://www.cs.princeto
 Ceci pour rappeler que toutes ces commandes, loins d'être anecdotiques, correspondaient à un cas d'usage majeur d'Unix à cette époque, et que disposer d'un dictionnaire fiable et performant était donc essentiel.
 
 # Les dictionnaires Français pour Unix
+Faute de dictionnaire français (voire anglais) disponible, les utilisateurs francophones ont été initialement privés de certaines de ces utilitaires de préparation documentaire. La réponse au besoin est d'abord venu d'un collectif d'utilisateurs, puis de chercheurs de la francophonie.
 
 ## Le Dico
-Le plus ancien dont j'aie connaissance est [Le Dico](https://manpages.debian.org/unstable/le-dico-de-rene-cougnenc/dico.1.fr.html) de [René Cougnenc](https://fr.wikipedia.org/wiki/Ren%C3%A9_Cougnenc), apparu en 1992 sous forme de logiciel pour Linux, puis pour MS-DOS, ensuite porté sous Windows par [Serge Delbono](http://leserged.online.fr/down.php).
+Le plus ancien dictionnaire Français pour Unix dont j'aie connaissance est [Le Dico](https://manpages.debian.org/unstable/le-dico-de-rene-cougnenc/dico.1.fr.html) de [René Cougnenc](https://fr.wikipedia.org/wiki/Ren%C3%A9_Cougnenc), apparu en 1992 sous forme de logiciel pour Linux, puis pour MS-DOS, ensuite porté sous Windows par [Serge Delbono](http://leserged.online.fr/down.php).
 
 Il est toujours diffusé aujourd'hui, par exemple [sous Linux Debian](http://snapshot.debian.org/package/le-dico-de-rene-cougnenc/).
 
