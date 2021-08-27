@@ -181,7 +181,7 @@ Sa liste de mots est un mélange des dictionnaires de l'IREQ et de l'UNIL/Associ
 Il est naturellement [téléchargeable](https://ftp.gnu.org/gnu/aspell/dict/fr/) sur le site du [projet GNU](https://www.gnu.org/).
 
 # Les autres dictionnaires francophones
-On trouve plusieurs dictionnaires francophones téléchargeables sur le Web pour utilisation hors ligne, mais la plupart sont relativement peu accessibles et rarement directement utilisables sous Unix.
+On trouve plusieurs dictionnaires francophones **téléchargeables sur le Web pour utilisation hors ligne**, mais la plupart sont relativement peu accessibles et rarement directement utilisables sous Unix.
 
 Voici une liste commentée de ceux que j'ai pu identifier:
 
@@ -189,3 +189,8 @@ Editeur|Nom|Contenu
 ---|---|---
 [Association des Bibliophiles Universels](http://abu.cnam.fr/INFO/) (ABU)|[Liste de mots](http://abu.cnam.fr/DICO/)|255.282 mots communs avec classe grammaticale<br>(dont mots accordés et 6.590 verbes conjugués)<br>35.957 communes françaises avec code postal<BR>12.437 prénoms<br>1.403 difficultés orthographiques<br>170 pays et lieux<br>Très intéressant, malheureusement le site n'a pas été mis à jour depuis 2002 et les adresses de contact ne fonctionnent plus.<br>[Téléchargement](http://abu.cnam.fr/DICO/)<br>[Licence ABU](http://abu.cnam.fr/cgi-bin/donner_licence)<br>[Package Python](https://github.com/HubTou/dict-fr-ABU) pour utilisation directe sous Unix ou autres
 [Freelang](https://www.freelang.com/infos.php)|[Liste de mots français](https://www.freelang.com/dictionnaire/dic-francais.php)|22.739 mots (dont noms propres, prénoms, lieux).<br>[Téléchargement](https://www.freelang.com/download/misc/liste_francais.zip)<br>[Licence Freeware](https://www.freelang.com/dictionnaire/dic-copyrights.php)
+
+## Historique des dictionnaires électroniques du français
+Deux liens intéressants pour approfondir le sujet et en apprendre plus sur son histoire :
+* [Les dictionnaires de langue française : de la genèse à l’Internet, un outil pour tous](https://books.openedition.org/pur/65603?lang=fr), de Jean Pruvost, dans [Le français, une langue pour réussir](https://books.openedition.org/pur/65522) sous la direction de Françoise Argod-Dutard, aux Presses universitaires de Rennes, en 2014
+* [Langue française, n°87, 1990. Dictionnaires électroniques du français](https://www.persee.fr/issue/lfr_0023-8368_1990_num_87_1?sectionId=lfr_0023-8368_1990_num_87_1_6321), sous la direction de Blandine Courtois et Max Silberztein. Avec un focus très fort, voire exclusif, sur les dictionnaires DELA.
