@@ -90,7 +90,7 @@ A partir de la V8 d'Unix en février 1985, apparaît une [page de manuel](https:
 * *etym\[ology\]*: inverted index to `webster' by root words (/usr1/dict/w7etym)
 * *web2*: Merriam-Webster New International Dictionary, Second  Edition, unabridged, words only (/usr1/dict/web2)
 * *oxford*: The Oxford Advanced Learner's Dictionary of Contemporary English, full text (/usr1/dict/oaldce/*)
-* *spell*: word list of spell(1) (/usr/dict/words)
+* *spell*: word list of [spell(1)](http://man.cat-v.org/unix_8th/1/spell) (/usr/dict/words)
 * *acro[nym]*: 17000 AT&T acronyms (/usr1/dict/acro)
 
 Outre le fait que tous ces dictionnaires ne soient pas de simples listes de mots et que les dictionnaires webster, oxford, web7 et etymology soient copyrightés et ne devraient pas être copiés sans autorisation, la page indique notamment que le fichier */usr/dict/words* n'a pas partout le même contenu :
