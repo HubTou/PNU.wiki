@@ -101,6 +101,22 @@ A partir de la version 8 d'Unix en février 1985 est distribué le [Writer's Wor
 
 Certaines commandes manipulaient des dictionnaires personnels ou spécialisés, dont pour l'anecdote, le [wwb/lib/wordlist](https://minnie.tuhs.org/cgi-bin/utree.pl?file=V8/usr/src/cmd/wwb/wordlist.d) de la commande [worduse](http://man.cat-v.org/unix_WWB/1/worduse) au format [strfile](https://github.com/HubTou/strfile/blob/main/README.md) utilisé par les [fortune](https://github.com/HubTou/fortune/blob/main/README.md) cookies :-)
 
+## Les utilitaires de préparation documentaire aux Bell Labs
+Unix est né dans le centre de recherche d'AT&T aux Bell Labs dont l'un des produits phares est naturellement la production de papiers de recherche, mais aussi un rayonnement à travers des publications d'ouvrages.
+
+Toujours dans l'excellent [Unix: A History and a Memoir](https://www.cs.princeton.edu/~bwk/memoir.html), [Brian Kernighan](https://en.wikipedia.org/wiki/Brian_Kernighan) explique comment un petit groupe de chercheurs issus de l'industrie a pu produire autant de livres influents :
+> A third factor is more technical: the symbiosis among C and Unix as a programming environment,
+> document preparation as a research area, and writing about technical computer topics as a major activity.
+> This began with text formatting programs like Doug McIlroy's Roff, Joe Ossana's Nroff and Troff,
+> and then the preprocessors like Eqn, Tbl, and so on.
+> Those tools made it easier to produce documents that included ever more typographically challenging content,
+> like mathematics, tables, figures, diagrams, and graphs. That in turn led to better writing, because
+> all of these documents preparation programs shared a vital characteristic: they made it easy to make multiple
+> revisions of documents and always have a clean copy to work from, as opposed to the slow and painful alternative
+> of giving material to a typist and waiting days for it to come back.
+
+Ceci pour rappeler que toutes ces commandes, loins d'être anecdotiques, correspondaient à un cas d'usage majeur d'Unix à cette époque, et que disposer d'un dictionnaire fiable et performant était donc essentiel.
+
 # Les dictionnaires Français pour Unix
 
 ## Le Dico
