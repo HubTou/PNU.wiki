@@ -15,3 +15,7 @@ It's meant to be pronounced "Pneu" (tyre in French), a "pun" which seems appropr
 8. [Wilderness Survival Guide](https://github.com/HubTou/PNU/wiki/Wilderness-Survival-Guide) - Unix commands on Windows systems
 9. Unearthed Arcana (TODO) - some reference web sites & books
 10. Deities & Demigods (TODO) - hall of fame of the people behind the tools
+
+Plus:
+
+D. [Les dictionnaires sous Unix](https://github.com/HubTou/PNU/wiki/Les-dictionnaires-sous-Unix) (An history of Unix & French dictionaries - in French only)
