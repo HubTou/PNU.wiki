@@ -131,7 +131,7 @@ Je ne résiste pas au plaisir de reproduire le début de son fichier README.TXT,
 ```
 
 ## IREQ-Francais
-Produit au Canada par [Martin Boyer](https://www.linkedin.com/in/martinboyer/) d'Hydro Québec entre 1993 et 1996, ce dictionnaire français est directement prévu pour être utilisé avec [ispell](https://en.wikipedia.org/wiki/Ispell), l'un des successeurs de *spell*.
+Produit au Canada entre 1993 et 1996 par [Martin Boyer](https://www.linkedin.com/in/martinboyer/), chercheur à l'[Institut de Recherche d'Hydro Québec](https://www.hydroquebec.com/innovation/fr/) (IREQ), ce dictionnaire français est directement prévu pour être utilisé avec [ispell](https://en.wikipedia.org/wiki/Ispell), l'un des successeurs de *spell*.
 
 Dans sa [version 1.4](http://ftp.lip6.fr/pub/ispell/francais/), il contient 24.419 mots simples et 23.199 mots "affixés", représentant un total de 221.376 mots ou variations de mots.
 
@@ -140,7 +140,7 @@ Pour faciliter la correction du dictionnaire, les mots sont groupés selon leur 
 Un fichier spécial décrit les règles de modification des racines qui permettent de créer plusieurs mots à partir de variations sur une même racine.
 
 ## Francais-GUTenberg
-Produit en Suisse en 1998 par Christophe Pythoud de la section de Linguistique de l'Université de Lausanne (UNIL), avec le soutien de l'[association Gutenberg](https://www.gutenberg.eu.org/), ce dictionnaire français est lui aussi prévu pour être utilisé avec [ispell](https://en.wikipedia.org/wiki/Ispell). Il succède directement au dictionnaire IREQ-Francais dont il entend [corriger les inconvénients liés à son utilisation
+Produit en Suisse en 1998 par Christophe Pythoud, chercheur à la [section de Linguistique](https://www.unil.ch/sli/home.html) de l'[Université de Lausanne](https://www.unil.ch/index.html) (UNIL), avec le soutien de l'[association Gutenberg](https://www.gutenberg.eu.org/), ce dictionnaire français est lui aussi prévu pour être utilisé avec [ispell](https://en.wikipedia.org/wiki/Ispell). Il succède directement au dictionnaire IREQ-Francais dont il entend [corriger les inconvénients liés à son utilisation
 avec ispell](cahiers.gutenberg.eu.org/cg-bin/article/CG_1998___28-29_252_0.pdf).
 
 Le site n'est aujourd'hui accessible que par son [archive Wayback Machine](https://web.archive.org/web/20000520082704/http://www.unil.ch:80/ling/cp/frgut.html#telecharge), mais une [liste de 336.531 mots du français](https://chrplr.github.io/openlexicon/datasets-info/Liste-de-mots-francais-Gutenberg/liste.de.mots.francais.frgut.txt) en a été extraite en février 1999 et reste accessible sur le [page openlexicon](https://chrplr.github.io/openlexicon/datasets-info/Liste-de-mots-francais-Gutenberg/README-liste-francais-Gutenberg.html) de [Christophe Pallier](http://www.pallier.org/liste-de-mots-francais.html). La [documentation de référence](https://chrplr.github.io/openlexicon/datasets-info/Liste-de-mots-francais-Gutenberg/Francais-Gutenberg-reference.pdf) est également accessible.
@@ -159,5 +159,5 @@ Voici une liste commentée de ceux que j'ai pu identifier:
 
 Editeur|Nom|Contenu
 ---|---|---
-[Association des Bibliophiles Universels](http://abu.cnam.fr/INFO/) (ABU)|[Liste de mots](http://abu.cnam.fr/DICO/)|255.282 mots communs avec classe grammaticale<br>(dont mots accordés et 6.590 verbes conjugués)<br>35.957 communes françaises avec code postal<BR>12.437 prénoms<br>1.403 difficultés orthographiques<br>170 pays et lieux<br>Très intéressant, malheureusement le site n'a pas mis à jour depuis 2002 et les adresses de contact ne fonctionnent plus.<br>[Téléchargement](http://abu.cnam.fr/DICO/)<br>[Licence ABU](http://abu.cnam.fr/cgi-bin/donner_licence)<br>[Package Python](https://github.com/HubTou/dict-fr-ABU) pour utilisation directe sous Unix ou autres
+[Association des Bibliophiles Universels](http://abu.cnam.fr/INFO/) (ABU)|[Liste de mots](http://abu.cnam.fr/DICO/)|255.282 mots communs avec classe grammaticale<br>(dont mots accordés et 6.590 verbes conjugués)<br>35.957 communes françaises avec code postal<BR>12.437 prénoms<br>1.403 difficultés orthographiques<br>170 pays et lieux<br>Très intéressant, malheureusement le site n'a pas été mis à jour depuis 2002 et les adresses de contact ne fonctionnent plus.<br>[Téléchargement](http://abu.cnam.fr/DICO/)<br>[Licence ABU](http://abu.cnam.fr/cgi-bin/donner_licence)<br>[Package Python](https://github.com/HubTou/dict-fr-ABU) pour utilisation directe sous Unix ou autres
 [Freelang](https://www.freelang.com/infos.php)|[Liste de mots français](https://www.freelang.com/dictionnaire/dic-francais.php)|22.739 mots (dont noms propres, prénoms, lieux).<br>[Téléchargement](https://www.freelang.com/download/misc/liste_francais.zip)<br>[Licence Freeware](https://www.freelang.com/dictionnaire/dic-copyrights.php)
