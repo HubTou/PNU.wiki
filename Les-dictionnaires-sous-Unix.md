@@ -200,7 +200,7 @@ Editeur|Nom|Contenu
 `Cette section est en cours de rédaction...`
 
 ## Les recherches en "documentation automatique" en France
-Pour faire le pendant avec ce qui se passait aux Bell Labs dans les années 1970 et cette "killer application" locale qu'était la préparation documentaire, on peut signaler des travaux de recherche publique antérieurs, tant aux Etats-Unis ([Chomsky](https://en.wikipedia.org/wiki/Noam_Chomsky)...), qu'en France.
+Pour faire le pendant de ce qui se passait aux Bell Labs dans les années 1970 et cette "killer application" locale qu'était la préparation documentaire, on peut signaler des travaux de recherche publique antérieurs, tant aux Etats-Unis ([Chomsky](https://en.wikipedia.org/wiki/Noam_Chomsky)...), qu'en France.
 
 L'ouvrage [L'informatique en France](https://livre.fnac.com/a2605677/MOUNIER-KHUN-L-informatique-en-france-de-la-seconde-guerre-mondiale-au-plan-calcul) de [Pierre-Eric Mounier-Kuhn](https://fr.wikipedia.org/wiki/Pierre-Eric_Mounier-Kuhn), en 2010, mentionne ainsi dès 1960 la création d'une Section d'automatique documentaire à l'[Institut Blaise Pascal](https://www.lip6.fr/recherche/team.php?acronyme=IBP%201946-1969), où :
 > La recherche automatique s'appuie sur un *thesaurus* mis en mémoire : synonymes, mots voisins ou composés...
@@ -217,7 +217,7 @@ Le fameux LADL de [Maurice Gross](https://fr.wikipedia.org/wiki/Maurice_Gross) �
 
 En conclusion sur les enjeux du sujet :
 
-> Retenons les principaux traits de l'histoire de l'autmatique documentaire au CNRS:
+> Retenons les principaux traits de l'histoire de l'automatique documentaire au [CNRS](https://fr.wikipedia.org/wiki/Centre_national_de_la_recherche_scientifique):
 > * Elle est initiée par des utilisateurs de machines informatiques, qui veulent développer des applications nouvelles, sont confrontés à des problèmes fondamentaux et décident de s'y attaquer en quittant leur discipline d'origine.
 > * [...] La discipline vers laquelle ils se tournent d'abord pour chercher des solutions est la linguistique. [...]
 > * Au-delà des recherches dont elle est l'objet, l'automatique documentaire a de considérables enjeux économiques dans la défense, les administrations et les grandes entreprises. Toutefois la vision prophétique de la recherche d'information, de l'indexation, du dictionnaire des paradigmes est sans doute trop en avance pour avoir des impacts directs sur le plan pratique.
