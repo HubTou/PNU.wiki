@@ -215,12 +215,14 @@ Plus loin :
 
 Le fameux LADL de Maurice Gross à l'origine des dictionnaires DELA...
 
+En conclusion sur les enjeux du sujet :
+
 > Retenons les principaux traits de l'histoire de l'autmatique documentaire au CNRS:
 > * Elle est initiée par des utilisateurs de machines informatiques, qui veulent développer des applications nouvelles, sont confrontés à des problèmes fondamentaux et décident de s'y attaquer en quittant leur discipline d'origine.
 > * [...] La discipline vers laquelle ils se tournent d'abord pour chercher des solutions est la linguistique. [...]
 > * Au-delà des recherches dont elle est l'objet, l'automatique documentaire a de considérables enjeux économiques dans la défense, les administrations et les grandes entreprises. Toutefois la vision prophétique de la recherche d'information, de l'indexation, du dictionnaire des paradigmes est sans doute trop en avance pour avoir des impacts directs sur le plan pratique.
 
-Mais on en constate rétrospectivement l'impact économique avec le poids d'un Google, qui s'est dès l'origine donné pour mission d'[organiser les informations à l'échelle mondiale dans le but de les rendre accessibles et utiles à tous](https://www.lemonde.fr/pixels/article/2018/09/04/google-a-t-il-accompli-la-mission-qu-il-s-etait-fixee_5349811_4408996.html).
+On constate rétrospectivement le poids économique de la recherche d'information, héritière de ces travaux de documentation automatique, avec le développement de Google, qui s'est dès l'origine donné pour mission d'[organiser les informations à l'échelle mondiale dans le but de les rendre accessibles et utiles à tous](https://www.lemonde.fr/pixels/article/2018/09/04/google-a-t-il-accompli-la-mission-qu-il-s-etait-fixee_5349811_4408996.html).
 
 ## Et les dictionnaires pour le projet PNU dans tout ça ?
 `Cette section est en cours de rédaction...`
