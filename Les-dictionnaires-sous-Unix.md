@@ -227,7 +227,7 @@ On constate rétrospectivement le poids économique de la recherche d'informatio
 ## Et les dictionnaires pour le projet PNU dans tout ça ?
 Se lancer dans un projet tel que [PNU](https://github.com/HubTou/PNU/blob/main/README.md) m'a confronté d'emblée à la nécessité de disposer d'une documentation technique correcte, et donc de travailler assez tôt dans le projet sur les outils de préparation documentaire, dont *man* constitue la partie émergée de l'iceberg, et *roff* et ses variantes la partie immergée. Le *contenu* conserve toutefois plus d'importance que les *contenants*...
 
-La particularité d'Unix étant d'être, bien plus qu'un système d'exploitation, un véritable système de traitement de données via ses multiples utilitaires de traitement de texte (au sens original et non dévoyé du terme) et filtres, le besoin de disposer de dictionnaires de langues a suivi très rapidement.
+La particularité d'Unix étant d'être, bien plus qu'un système d'exploitation, un véritable système de traitement de données via ses multiples utilitaires de [traitement de texte](https://en.wikipedia.org/wiki/Category:Unix_text_processing_utilities) (au sens original et non dévoyé du terme) et filtres, le besoin de disposer de dictionnaires de langues a suivi très rapidement.
 
 Mais c'est également une nécessité pour d'autres domaines qui m'intéressent comme la cryptographie et les jeux de lettres.
 
