@@ -180,6 +180,9 @@ Sa liste de mots est un mélange des dictionnaires de l'IREQ et de l'UNIL/Associ
 
 Il est naturellement [téléchargeable](https://ftp.gnu.org/gnu/aspell/dict/fr/) sur le site du [projet GNU](https://www.gnu.org/).
 
+## Grammalecte dic
+`A renseigner...`
+
 # Les autres dictionnaires francophones
 On trouve plusieurs dictionnaires francophones **téléchargeables sur le Web pour utilisation hors ligne**, mais la plupart sont relativement peu accessibles et rarement directement utilisables sous Unix.
 
@@ -190,10 +193,39 @@ Editeur|Nom|Contenu
 [Association des Bibliophiles Universels](http://abu.cnam.fr/INFO/) (ABU)|[Liste de mots](http://abu.cnam.fr/DICO/)|255.282 mots communs avec classe grammaticale<br>(dont mots accordés et 6.590 verbes conjugués)<br>35.957 communes françaises avec code postal<BR>12.437 prénoms<br>1.403 difficultés orthographiques<br>170 pays et lieux<br>Très intéressant, malheureusement le site n'a pas été mis à jour depuis 2002 et les adresses de contact ne fonctionnent plus.<br>[Téléchargement](http://abu.cnam.fr/DICO/) - dernière mise à jour en 2002 au plus tard<br>[Licence ABU](http://abu.cnam.fr/cgi-bin/donner_licence)<br>[Package Python](https://github.com/HubTou/dict-fr-ABU) pour utilisation directe sous Unix ou autres
 [Freelang](https://www.freelang.com/infos.php)|[Liste de mots français](https://www.freelang.com/dictionnaire/dic-francais.php)|22.739 mots (dont noms propres, prénoms, lieux).<br>[Téléchargement](https://www.freelang.com/download/misc/liste_francais.zip) - dernière mise à jour 26/3/2003<br>[Licence Freeware](https://www.freelang.com/dictionnaire/dic-copyrights.php)
 [Laboratoire d'Automatique Documentaire et Linguistique](https://infolingu.univ-mlv.fr/LADL/Historique.html) (LADL),<br>aujourd'hui intégré à l'[Institut Gaspard Monge](https://igm.univ-gustave-eiffel.fr/) (IGM) de l'[Université Gustave Eiffel](https://www.univ-gustave-eiffel.fr/)|[Dictionnaire DELA fléchi du français](http://infolingu.univ-mlv.fr/DonneesLinguistiques/Presentation.html)|Comporte 683.824 entrées simples pour 102.073 lemmes différents et 108.436 entrées composées pour 83.604 lemmes différents<br>[Téléchargement](https://infolingu.univ-mlv.fr/DonneesLinguistiques/Dictionnaires/telechargement.html) - dernière mise à jour le 16/3/2006<br>[Licence LGPLLR](http://infolingu.univ-mlv.fr/DonneesLinguistiques/Lexiques-Grammaires/lgpllr.html)<br>[Package Python](https://github.com/HubTou/dict-fr-DELA) pour utilisation directe sous Unix ou autres
+`...`|`Lexique / Open Lexicon FR`|`...`
+`...`|`DEM et LVF`|`...`
+`...`|`WiktionaryX`|`...`
 
 `Cette section est en cours de rédaction...`
 
+## Les recherches en "documentation automatique" en France
+Pour faire le pendant avec ce qui se passait aux Bell Labs dans les années 1970 et cette "killer application" locale qu'était la préparation documentaire, on peut signaler des travaux de recherche publique antérieurs, tant aux Etats-Unis ([Chomsky](https://en.wikipedia.org/wiki/Noam_Chomsky)...), qu'en France.
+
+L'ouvrage [L'informatique en France](https://livre.fnac.com/a2605677/MOUNIER-KHUN-L-informatique-en-france-de-la-seconde-guerre-mondiale-au-plan-calcul) de [Pierre-Eric Mounier-Kuhn](https://fr.wikipedia.org/wiki/Pierre-Eric_Mounier-Kuhn), en 2010, mentionne ainsi dès 1960 la création d'une Section d'automatique documentaire à l'[Institut Blaise Pascal](https://www.lip6.fr/recherche/team.php?acronyme=IBP%201946-1969), où :
+> La recherche automatique s'appuie sur un *thesaurus* mis en mémoire : synonymes, mots voisins ou composés...
+> réseau reliant les mots les uns aux autres.
+
+Plus loin :
+> En 1963 la Section d'analyse documentaire a entrepris, sous contrat DGRST, d'inventorier
+> `les études et applications intéressant le traitement automatique de l'information non numérique,
+> principalement la documentation et la traduction automatiques`. Le but est de permettre aux chercheurs
+> de s'informer des principaux travaux menés dans ces domaines à travers le monde.
+> Ce Groupe d'études sur l'information scientifique [...] devient en 1966 `laboratoire d'automatique doumentaire et linguistique`.
+
+Le fameux LADL de Maurice Gross à l'origine des dictionnaires DELA...
+
+> Retenons les principaux traits de l'histoire de l'autmatique documentaire au CNRS:
+> * Elle est initiée par des utilisateurs de machines informatiques, qui veulent développer des applications nouvelles, sont confrontés à des problèmes fondamentaux et décident de s'y attaquer en quittant leur discipline d'origine.
+> * [...] La discipline vers laquelle ils se tournent d'abord pour chercher des solutions est la linguistique. [...]
+> * Au-delà des recherches dont elle est l'objet, l'automatique documentaire a de considérables enjeux économiques dans la défense, les administrations et les grandes entreprises. Toutefois la vision prophétique de la recherche d'information, de l'indexation, du dictionnaire des paradigmes est sans doute trop en avance pour avoir des impacts directs sur le plan pratique.
+
+Mais on en constate rétrospectivement l'impact économique avec le poids d'un Google, qui s'est dès l'origine donné pour mission d'[organiser les informations à l'échelle mondiale dans le but de les rendre accessibles et utiles à tous](https://www.lemonde.fr/pixels/article/2018/09/04/google-a-t-il-accompli-la-mission-qu-il-s-etait-fixee_5349811_4408996.html).
+
+## Et les dictionnaires pour le projet PNU dans tout ça ?
+`Cette section est en cours de rédaction...`
+
 ## Historique des dictionnaires électroniques du français
-Deux liens intéressants pour approfondir le sujet et en apprendre plus sur son histoire :
+Voici deux liens intéressants pour approfondir le sujet et en apprendre plus sur son histoire :
 * [Les dictionnaires de langue française : de la genèse à l’Internet, un outil pour tous](https://books.openedition.org/pur/65603?lang=fr), de Jean Pruvost, dans [Le français, une langue pour réussir](https://books.openedition.org/pur/65522) sous la direction de Françoise Argod-Dutard, aux Presses universitaires de Rennes, en 2014
 * [Langue française, n°87, 1990. Dictionnaires électroniques du français](https://www.persee.fr/issue/lfr_0023-8368_1990_num_87_1?sectionId=lfr_0023-8368_1990_num_87_1_6321), sous la direction de Blandine Courtois et Max Silberztein. Avec un focus très fort, voire exclusif, sur les dictionnaires DELA.
