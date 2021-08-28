@@ -225,7 +225,13 @@ En conclusion sur les enjeux du sujet :
 On constate rétrospectivement le poids économique de la recherche d'information, héritière de ces travaux de documentation automatique, avec le développement de Google, qui s'est dès l'origine donné pour mission d'[organiser les informations à l'échelle mondiale dans le but de les rendre accessibles et utiles à tous](https://www.lemonde.fr/pixels/article/2018/09/04/google-a-t-il-accompli-la-mission-qu-il-s-etait-fixee_5349811_4408996.html).
 
 ## Et les dictionnaires pour le projet PNU dans tout ça ?
-`Cette section est en cours de rédaction...`
+Se lancer dans un projet tel que PNU m'a confronté d'emblée à la nécessité de disposer d'une documentation technique correcte, et donc de travailler assez tôt dans le projet sur les outils de préparation documentaire, dont *man* constitue la partie émergée de l'iceberg, et *roff* et ses variantes la partie immergée. Le *contenu* conserve toutefois plus d'importance que les *contenants*...
+
+La particularité d'Unix étant d'être, bien plus qu'un système d'exploitation, un véritable système de traitement de données via ses multiples utilitaires et filtres, le besoin de disposer de dictionnaires de langues a suivi très rapidement.
+
+Mais c'est également une nécessité pour d'autres domaines qui m'intéressent comme la cryptographie et les jeux de lettres.
+
+On pourrait se demander à quoi bon consacrer tant d'efforts à refaire ce qui existe déjà ? Au-delà du prétexte pédagogique et de l'occasion de mise en pratique de "nouveaux" savoirs techniques, il s'agit surtout d'un voyage mémoriel qui permet de remettre en perspective l'Histoire de ma Discipline.
 
 ## Historique des dictionnaires électroniques du français
 Voici deux liens intéressants pour approfondir le sujet et en apprendre plus sur son histoire :
