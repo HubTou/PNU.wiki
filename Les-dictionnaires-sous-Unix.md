@@ -231,7 +231,7 @@ La particularité d'Unix étant d'être, bien plus qu'un système d'exploitation
 
 Mais c'est également une nécessité pour d'autres domaines qui m'intéressent comme la cryptographie et les jeux de lettres.
 
-On pourrait se demander à quoi bon consacrer tant d'efforts à refaire ce qui existe déjà ? Au-delà du prétexte pédagogique et de l'occasion de mise en pratique de "nouveaux" savoirs techniques, il s'agit surtout d'un voyage mémoriel qui permet de remettre en perspective l'Histoire de ma Discipline.
+On pourrait se demander à quoi bon consacrer tant d'efforts à refaire ce qui existe déjà ? Au-delà du prétexte pédagogique et de l'occasion de mise en pratique de "nouveaux" savoirs techniques, il s'agit surtout d'un voyage mémoriel qui me permet de remettre en perspective l'Histoire de ma Discipline.
 
 ## Historique des dictionnaires électroniques du français
 Voici deux liens intéressants pour approfondir le sujet et en apprendre plus sur son histoire :
