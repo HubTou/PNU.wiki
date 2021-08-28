@@ -213,7 +213,7 @@ Plus loin :
 > de s'informer des principaux travaux menés dans ces domaines à travers le monde.
 > Ce Groupe d'études sur l'information scientifique [...] devient en 1966 `laboratoire d'automatique doumentaire et linguistique`.
 
-Le fameux LADL de Maurice Gross à l'origine des dictionnaires DELA...
+Le fameux LADL de [Maurice Gross](https://fr.wikipedia.org/wiki/Maurice_Gross) à l'origine des dictionnaires DELA...
 
 En conclusion sur les enjeux du sujet :
 
@@ -225,9 +225,9 @@ En conclusion sur les enjeux du sujet :
 On constate rétrospectivement le poids économique de la recherche d'information, héritière de ces travaux de documentation automatique, avec le développement de Google, qui s'est dès l'origine donné pour mission d'[organiser les informations à l'échelle mondiale dans le but de les rendre accessibles et utiles à tous](https://www.lemonde.fr/pixels/article/2018/09/04/google-a-t-il-accompli-la-mission-qu-il-s-etait-fixee_5349811_4408996.html).
 
 ## Et les dictionnaires pour le projet PNU dans tout ça ?
-Se lancer dans un projet tel que PNU m'a confronté d'emblée à la nécessité de disposer d'une documentation technique correcte, et donc de travailler assez tôt dans le projet sur les outils de préparation documentaire, dont *man* constitue la partie émergée de l'iceberg, et *roff* et ses variantes la partie immergée. Le *contenu* conserve toutefois plus d'importance que les *contenants*...
+Se lancer dans un projet tel que [PNU](https://github.com/HubTou/PNU/blob/main/README.md) m'a confronté d'emblée à la nécessité de disposer d'une documentation technique correcte, et donc de travailler assez tôt dans le projet sur les outils de préparation documentaire, dont *man* constitue la partie émergée de l'iceberg, et *roff* et ses variantes la partie immergée. Le *contenu* conserve toutefois plus d'importance que les *contenants*...
 
-La particularité d'Unix étant d'être, bien plus qu'un système d'exploitation, un véritable système de traitement de données via ses multiples utilitaires et filtres, le besoin de disposer de dictionnaires de langues a suivi très rapidement.
+La particularité d'Unix étant d'être, bien plus qu'un système d'exploitation, un véritable système de traitement de données via ses multiples utilitaires de traitement de texte (au sens original et non dévoyé du terme) et filtres, le besoin de disposer de dictionnaires de langues a suivi très rapidement.
 
 Mais c'est également une nécessité pour d'autres domaines qui m'intéressent comme la cryptographie et les jeux de lettres.
 
