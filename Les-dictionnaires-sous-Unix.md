@@ -84,7 +84,7 @@ Comme l'indique sa [page de manuel](https://minnie.tuhs.org/cgi-bin/utree.pl?fil
 ## dict(7)
 D'autres fichiers de dictionnaires étaient utilisés par la commande *look*.
 
-A partir de la V8 d'Unix en février 1985, apparaît une [page de manuel](https://minnie.tuhs.org/cgi-bin/utree.pl?file=V8/usr/man/man7/dict.7) référencant les dictionnaires suivants :
+A partir de la V8 d'Unix en février 1985, apparaît une [page de manuel](https://minnie.tuhs.org/cgi-bin/utree.pl?file=V8/usr/man/man7/dict.7) référencant les dictionnaires suivants, ainsi qu'un script Shell nommé *dict.sh* permettant d'y faire des recherches :
 * *webster*: Merriam-Webster Collegiate Dictionary, Seventh Edition, full text (/usr1/dict/w7full/*)
 * *web7*: same, words only (/usr/dict/words)
 * *etym\[ology\]*: inverted index to `webster' by root words (/usr1/dict/w7etym)
@@ -95,6 +95,20 @@ A partir de la V8 d'Unix en février 1985, apparaît une [page de manuel](https:
 
 Outre le fait que tous ces dictionnaires ne soient pas de simples listes de mots et que les dictionnaires webster, oxford, web7 et etymology soient copyrightés et ne devraient pas être copiés sans autorisation, la page indique notamment que le fichier */usr/dict/words* n'a pas partout le même contenu :
 > /usr/dict/words - spell or web7, depending on machine
+
+Le script [dict.sh](https://www.tuhs.org/cgi-bin/utree.pl?file=V10/cmd/dict/dict.sh) est disponible dans le code source de la V10 d'Unix.
+
+On y trouve la trace d'autres dictionnaires :
+* *pron*: Merriam-Webster Collegiate 7th ed, words and pronunciations
+* *oed*:        New English Dictionary (OED), fragment, bu-cz
+* *slang*:      New Dictionary of American Slang
+* *thesaurus*:  Collins Thesaurus
+* *thesaurusa*: same, augmented with backreferences
+* *names*:      Oxford Dictionary of Names
+* *places*:     128,000 US populated places
+* *towns*:      45,000 US places
+
+Ainsi qu'un certain nombres de sous-commandes associées à ces dictionnaires spécifiques, qui ne sont donc jamais devenues *mainstream* du fait de la non diffusion des données associées : *colthlook*, *colthread*, *ldefine*, *namelook[1]*, *nameread*, *odefine*, *odqlook[1]*, *oedread*, *slanglook*, *wdefine*... 
 
 ## wwb(w)
 A partir de la version 8 d'Unix en février 1985 est distribué le [Writer's Workbench](https://en.wikipedia.org/wiki/Writer%27s_Workbench) (wwb), un ensemble de commandes destinées aux rédacteurs de documents (nombreux aux [Bell Labs](https://en.wikipedia.org/wiki/Bell_Labs)), permettant notamment des corrections grammaticales et stylistiques, au-delà des corrections orthographiques.
