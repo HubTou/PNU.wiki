@@ -81,10 +81,10 @@ Autre commande apparue dans la V7 d'Unix en janvier 1979, la commande *look* év
 
 Comme l'indique sa [page de manuel](https://minnie.tuhs.org/cgi-bin/utree.pl?file=V7/usr/man/man1/look.1), le fichier */usr/dict/words* était utilisé par défaut en l'absence de source spécifique.
 
-## dict(7)
+## dict(7) et dict.sh
 D'autres fichiers de dictionnaires étaient utilisés par la commande *look*.
 
-A partir de la V8 d'Unix en février 1985, apparaît une [page de manuel](https://minnie.tuhs.org/cgi-bin/utree.pl?file=V8/usr/man/man7/dict.7) référencant les dictionnaires suivants, ainsi qu'un script Shell nommé *dict.sh* permettant d'y faire des recherches :
+A partir de la V8 d'Unix en février 1985, apparaît une [page de manuel](https://minnie.tuhs.org/cgi-bin/utree.pl?file=V8/usr/man/man7/dict.7) référencant les dictionnaires suivants, ainsi qu'un script *dict.sh* permettant d'y faire des recherches :
 * *webster*: Merriam-Webster Collegiate Dictionary, Seventh Edition, full text (/usr1/dict/w7full/*)
 * *web7*: same, words only (/usr/dict/words)
 * *etym\[ology\]*: inverted index to `webster' by root words (/usr1/dict/w7etym)
@@ -97,7 +97,6 @@ Outre le fait que tous ces dictionnaires ne soient pas de simples listes de mots
 > /usr/dict/words - spell or web7, depending on machine
 
 Le script [dict.sh](https://www.tuhs.org/cgi-bin/utree.pl?file=V10/cmd/dict/dict.sh) est disponible dans le code source de la V10 d'Unix.
-
 On y trouve la trace d'autres dictionnaires :
 * *pron*: Merriam-Webster Collegiate 7th ed, words and pronunciations
 * *oed*:        New English Dictionary (OED), fragment, bu-cz
